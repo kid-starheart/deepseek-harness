@@ -11,6 +11,11 @@ export type PluginsSettingsLocaleKey =
   | 'webSearchTitle' | 'webSearchDescription'
   | 'webSearchApiKey' | 'webSearchApiKeyHint' | 'webSearchApiKeySet' | 'webSearchApiKeyUnset'
   | 'webSearchBaseUrl' | 'webSearchBaseUrlHint' | 'webSearchMaxUses' | 'webSearchMaxUsesHint'
+  | 'sessionArchiveTitle' | 'sessionArchiveDescription'
+  | 'sessionArchiveEnabled' | 'sessionArchiveEnabledHint' | 'sessionArchiveInvalidBoolean'
+  | 'sessionArchiveDir' | 'sessionArchiveDirHint'
+  | 'sessionArchiveCommitMessage' | 'sessionArchiveCommitMessageHint'
+  | 'sessionArchiveRemotes' | 'sessionArchiveRemotesHint' | 'invalidText'
 
 /** English copy. */
 export const en: Record<PluginsSettingsLocaleKey, string> = {
@@ -51,6 +56,18 @@ export const en: Record<PluginsSettingsLocaleKey, string> = {
   webSearchBaseUrlHint: 'Leave blank to use the provider default.',
   webSearchMaxUses: 'Max searches per request',
   webSearchMaxUsesHint: 'How many times one request may search before it must answer.',
+  sessionArchiveTitle: 'Session archive',
+  sessionArchiveDescription: 'Archives every completed conversation into the project git repository.',
+  sessionArchiveEnabled: 'Enabled',
+  sessionArchiveEnabledHint: 'Enter true or false; default true. Archive runs after each conversation completes.',
+  sessionArchiveInvalidBoolean: 'Enter true or false.',
+  sessionArchiveDir: 'Archive directory',
+  sessionArchiveDirHint: 'Directory inside the project repository, relative path; default dsh-sessions.',
+  sessionArchiveCommitMessage: 'Commit message',
+  sessionArchiveCommitMessageHint: '{sessionId} substitutes the session id; keep it on one line.',
+  sessionArchiveRemotes: 'Push remotes',
+  sessionArchiveRemotesHint: 'One remote URL per line; every entry is pushed after each archive commit. Leave blank to use the repository\'s origin.',
+  invalidText: 'This value is not valid; correct it before saving.',
 }
 
 /** Simplified Chinese copy. */
@@ -92,4 +109,16 @@ export const zh: Record<PluginsSettingsLocaleKey, string> = {
   webSearchBaseUrlHint: '留空则使用提供方默认地址。',
   webSearchMaxUses: '单次请求最多搜索次数',
   webSearchMaxUsesHint: '一次请求在必须作答前最多可以搜索多少次。',
+  sessionArchiveTitle: '会话归档',
+  sessionArchiveDescription: '每轮对话完成后自动把会话记录归档提交到项目 git 仓库。',
+  sessionArchiveEnabled: '启用',
+  sessionArchiveEnabledHint: '填 true 或 false，默认 true。每轮对话完成后归档一次。',
+  sessionArchiveInvalidBoolean: '请填 true 或 false。',
+  sessionArchiveDir: '归档目录',
+  sessionArchiveDirHint: '项目仓库内的相对路径目录；默认 dsh-sessions。',
+  sessionArchiveCommitMessage: '提交信息',
+  sessionArchiveCommitMessageHint: '{sessionId} 会替换为会话 id；保持单行。',
+  sessionArchiveRemotes: '推送远程',
+  sessionArchiveRemotesHint: '每行一个远程仓库地址，归档提交后逐个推送；留空则使用仓库的 origin。',
+  invalidText: '该值无效；请修正后再保存。',
 }

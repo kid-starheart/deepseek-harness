@@ -84,6 +84,12 @@
     - id: session-stats
       name: '@deepseek-ai/dsh-session-stats'
 
+    # Auto-archive every completed conversation's session log into the
+    # project git repository; behavior lives in the `session-archive`
+    # settings namespace (settings card editable, default on).
+    - id: session-archive
+      name: '@deepseek-ai/dsh-session-archive'
+
     # Resolve bind host, SSH launch, and display once at boot, then mount the
     # matching dual-face directory picker. Mount -native or -browse directly in
     # an overlay to pin the interaction.
