@@ -1,0 +1,1807 @@
+{
+  "unit": {
+    "name": "session_projcache",
+    "version": 3
+  },
+  "global": null,
+  "tables": {
+    "sessions": {
+      "session-b15069dd-590f-431c-a5ae-2731608ed333": {
+        "identity": {
+          "createdAt": 1786870160530,
+          "cwd": "/home/kidxx/git/yo"
+        },
+        "rows": {
+          "title": {
+            "ver": 1,
+            "seq": 215183,
+            "val": "yo项目初始开发"
+          },
+          "goal": {
+            "ver": 4,
+            "seq": 215183,
+            "val": {
+              "goal": {
+                "id": "goal-a2715a48-c11e-47c6-b46c-1f874a404ef7",
+                "revision": 4,
+                "objective": "Build a complete, runnable \"Online Video Download Manager\" web app in /home/kidxx/git/yo from scratch: React+TS+Vite+Tailwind frontend, Node.js+TS+Fastify backend, SQLite storage, task queue with concurrency limits, video URL parsing (YouTube/Bilibili/Vimeo/X/TikTok/Instagram via yt-dlp), download manager with pause/resume/cancel/retry, history, dashboard, settings, dark mode, responsive design, Docker support, README. Then run servers, test in browser (homepage, URL parsing, task lifecycle, pause/resume/cancel/retry, history, dashboard, settings, dark mode, mobile), stress test with 20 concurrent tasks, fix all bugs found, and report final acceptance summary.",
+                "phase": "complete",
+                "maxGoalRounds": 30
+              },
+              "roundsStarted": 0,
+              "createdAt": 1788036695479,
+              "updatedAt": 1788197246240
+            }
+          },
+          "sessionStats": {
+            "ver": 1,
+            "seq": 215183,
+            "val": {
+              "turns": 28,
+              "steps": 496,
+              "llmMs": 6147502,
+              "toolMs": 4151247,
+              "ttftMs": 3935108,
+              "ttftSteps": 469,
+              "decodeMs": 2212394,
+              "decodeTokens": 280916,
+              "lastTurn": 28,
+              "openStep": null,
+              "pendingCalls": {}
+            }
+          },
+          "subagentTiming": {
+            "ver": 2,
+            "seq": 215183,
+            "val": {
+              "descriptorSeen": false,
+              "settledMs": 0
+            }
+          },
+          "subagent": {
+            "ver": 2,
+            "seq": 215183,
+            "val": {}
+          },
+          "tokenUsage": {
+            "ver": 1,
+            "seq": 215183,
+            "val": {
+              "totals": {
+                "uncachedInputTokens": 7819514,
+                "outputTokens": 280916,
+                "cacheReadTokens": 51846912,
+                "cacheWriteTokens": 0
+              },
+              "last": {
+                "turn": 28,
+                "step": 2,
+                "buckets": {
+                  "uncachedInputTokens": 0,
+                  "outputTokens": 0,
+                  "cacheReadTokens": 0,
+                  "cacheWriteTokens": 0
+                }
+              }
+            }
+          },
+          "contextPressure": {
+            "ver": 4,
+            "seq": 215183,
+            "val": {
+              "surfaceTokens": 67810,
+              "contextWindow": 262144,
+              "pressureTokens": 0,
+              "sampledSurfaceTokens": 67810
+            }
+          },
+          "contextBreakdown": {
+            "ver": 2,
+            "seq": 215183,
+            "val": {
+              "systemTokens": 1505,
+              "toolsTokens": 6376,
+              "messageTokens": 67810
+            }
+          },
+          "permissions": {
+            "ver": 1,
+            "seq": 215183,
+            "val": {
+              "preset": "danger-full-access",
+              "sandbox": "danger-full-access",
+              "approval": "never"
+            }
+          },
+          "sessionListMetadata": {
+            "ver": 1,
+            "seq": 215183,
+            "val": {
+              "blank": false,
+              "lastPromptAt": 1788563085361
+            }
+          },
+          "imageLimits": {
+            "ver": 1,
+            "seq": 215183,
+            "val": null
+          },
+          "todos": {
+            "ver": 2,
+            "seq": 215183,
+            "val": null
+          },
+          "plan": {
+            "ver": 1,
+            "seq": 215183,
+            "val": {
+              "active": false,
+              "wanted": null
+            }
+          }
+        }
+      },
+      "session-eac6781a-4170-4de3-8fe5-0310e5d5c36e": {
+        "identity": {
+          "createdAt": 1787045234951,
+          "cwd": "/home/kidxx/git/yo"
+        },
+        "rows": {
+          "title": {
+            "ver": 1,
+            "seq": 12585,
+            "val": "你好"
+          },
+          "goal": {
+            "ver": 4,
+            "seq": 12585,
+            "val": {
+              "goal": {
+                "id": "goal-854f9506-2d93-4eb4-ab34-c7de0ac9c4b9",
+                "revision": 1,
+                "objective": "从零开始开发一个功能完整、可运行的「在线视频下载管理器」Web 应用：包含 React+TS+Vite+Tailwind 前端、Node+TS+Express 后端、SQLite 数据库、任务队列系统，支持 YouTube/Bilibili/Vimeo/X/TikTok/Instagram 的 URL 解析与下载任务管理、Dashboard、历史、设置、响应式设计、错误处理、任务恢复、Docker 部署；并完成浏览器自动测试、压力测试、自主修复 bug 和最终验收报告。项目需在 /home/kidxx/git/yo 下真实运行。",
+                "phase": "active",
+                "maxGoalRounds": 40
+              },
+              "roundsStarted": 0,
+              "createdAt": 1787049462211,
+              "updatedAt": 1787049462211
+            }
+          },
+          "sessionStats": {
+            "ver": 1,
+            "seq": 12585,
+            "val": {
+              "turns": 6,
+              "steps": 43,
+              "llmMs": 332239,
+              "toolMs": 8428,
+              "ttftMs": 251393,
+              "ttftSteps": 38,
+              "decodeMs": 80846,
+              "decodeTokens": 31777,
+              "lastTurn": 6,
+              "openStep": null,
+              "pendingCalls": {}
+            }
+          },
+          "subagentTiming": {
+            "ver": 2,
+            "seq": 12585,
+            "val": {
+              "descriptorSeen": false,
+              "settledMs": 0
+            }
+          },
+          "subagent": {
+            "ver": 2,
+            "seq": 12585,
+            "val": {}
+          },
+          "tokenUsage": {
+            "ver": 1,
+            "seq": 12585,
+            "val": {
+              "totals": {
+                "uncachedInputTokens": 670476,
+                "outputTokens": 31777,
+                "cacheReadTokens": 153091,
+                "cacheWriteTokens": 0
+              },
+              "last": {
+                "turn": 6,
+                "step": 1,
+                "buckets": {
+                  "uncachedInputTokens": 0,
+                  "outputTokens": 0,
+                  "cacheReadTokens": 0,
+                  "cacheWriteTokens": 0
+                }
+              }
+            }
+          },
+          "contextPressure": {
+            "ver": 4,
+            "seq": 12585,
+            "val": {
+              "surfaceTokens": 31881,
+              "contextWindow": 2000000,
+              "pressureTokens": 0,
+              "sampledSurfaceTokens": 31881
+            }
+          },
+          "contextBreakdown": {
+            "ver": 2,
+            "seq": 12585,
+            "val": {
+              "systemTokens": 1504,
+              "toolsTokens": 6376,
+              "messageTokens": 31881
+            }
+          },
+          "permissions": {
+            "ver": 1,
+            "seq": 12585,
+            "val": {
+              "preset": "danger-full-access",
+              "sandbox": "danger-full-access",
+              "approval": "never"
+            }
+          },
+          "sessionListMetadata": {
+            "ver": 1,
+            "seq": 12585,
+            "val": {
+              "blank": false,
+              "lastPromptAt": 1787050559403
+            }
+          },
+          "imageLimits": {
+            "ver": 1,
+            "seq": 12585,
+            "val": null
+          },
+          "todos": {
+            "ver": 2,
+            "seq": 12585,
+            "val": null
+          },
+          "plan": {
+            "ver": 1,
+            "seq": 12585,
+            "val": {
+              "active": false,
+              "wanted": null
+            }
+          }
+        }
+      },
+      "session-3ee92611-dcea-4b16-ad63-dfd88f976328": {
+        "identity": {
+          "createdAt": 1788031609891,
+          "cwd": "/home/kidxx/git/yo"
+        },
+        "rows": {
+          "title": {
+            "ver": 1,
+            "seq": 226,
+            "val": "你是什么模型"
+          },
+          "goal": {
+            "ver": 4,
+            "seq": 226,
+            "val": null
+          },
+          "sessionStats": {
+            "ver": 1,
+            "seq": 226,
+            "val": {
+              "turns": 4,
+              "steps": 4,
+              "llmMs": 4684,
+              "toolMs": 0,
+              "ttftMs": 3209,
+              "ttftSteps": 1,
+              "decodeMs": 1475,
+              "decodeTokens": 170,
+              "lastTurn": 4,
+              "openStep": null,
+              "pendingCalls": {}
+            }
+          },
+          "subagentTiming": {
+            "ver": 2,
+            "seq": 226,
+            "val": {
+              "descriptorSeen": false,
+              "settledMs": 0
+            }
+          },
+          "subagent": {
+            "ver": 2,
+            "seq": 226,
+            "val": {}
+          },
+          "tokenUsage": {
+            "ver": 1,
+            "seq": 226,
+            "val": {
+              "totals": {
+                "uncachedInputTokens": 1432,
+                "outputTokens": 170,
+                "cacheReadTokens": 6144,
+                "cacheWriteTokens": 0
+              },
+              "last": {
+                "turn": 4,
+                "step": 1,
+                "buckets": {
+                  "uncachedInputTokens": 1432,
+                  "outputTokens": 170,
+                  "cacheReadTokens": 6144,
+                  "cacheWriteTokens": 0
+                }
+              }
+            }
+          },
+          "contextPressure": {
+            "ver": 4,
+            "seq": 226,
+            "val": {
+              "surfaceTokens": 281,
+              "contextWindow": 262144,
+              "pressureTokens": 7576,
+              "sampledSurfaceTokens": 172
+            }
+          },
+          "contextBreakdown": {
+            "ver": 2,
+            "seq": 226,
+            "val": {
+              "systemTokens": 1505,
+              "toolsTokens": 6376,
+              "messageTokens": 281
+            }
+          },
+          "permissions": {
+            "ver": 1,
+            "seq": 226,
+            "val": {
+              "preset": "danger-full-access",
+              "sandbox": "danger-full-access",
+              "approval": "never"
+            }
+          },
+          "sessionListMetadata": {
+            "ver": 1,
+            "seq": 226,
+            "val": {
+              "blank": false,
+              "lastPromptAt": 1788036661677
+            }
+          },
+          "imageLimits": {
+            "ver": 1,
+            "seq": 226,
+            "val": null
+          },
+          "todos": {
+            "ver": 2,
+            "seq": 226,
+            "val": null
+          },
+          "plan": {
+            "ver": 1,
+            "seq": 226,
+            "val": {
+              "active": false,
+              "wanted": null
+            }
+          }
+        }
+      },
+      "session-ce70365d-bfcf-4d99-9f82-bc54311eebc7": {
+        "identity": {
+          "createdAt": 1788192625770,
+          "cwd": "/home/kidxx/git/deepseek-harness"
+        },
+        "rows": {
+          "title": {
+            "ver": 1,
+            "seq": 9777,
+            "val": "帮我在readme文件里加下 restar.sh"
+          },
+          "goal": {
+            "ver": 4,
+            "seq": 9777,
+            "val": null
+          },
+          "sessionStats": {
+            "ver": 1,
+            "seq": 9777,
+            "val": {
+              "turns": 2,
+              "steps": 17,
+              "llmMs": 450036,
+              "toolMs": 185331,
+              "ttftMs": 301297,
+              "ttftSteps": 16,
+              "decodeMs": 148739,
+              "decodeTokens": 11783,
+              "lastTurn": 2,
+              "openStep": null,
+              "pendingCalls": {}
+            }
+          },
+          "subagentTiming": {
+            "ver": 2,
+            "seq": 9777,
+            "val": {
+              "descriptorSeen": false,
+              "settledMs": 0
+            }
+          },
+          "subagent": {
+            "ver": 2,
+            "seq": 9777,
+            "val": {}
+          },
+          "tokenUsage": {
+            "ver": 1,
+            "seq": 9777,
+            "val": {
+              "totals": {
+                "uncachedInputTokens": 134774,
+                "outputTokens": 11783,
+                "cacheReadTokens": 352512,
+                "cacheWriteTokens": 0
+              },
+              "last": {
+                "turn": 2,
+                "step": 16,
+                "buckets": {
+                  "uncachedInputTokens": 2262,
+                  "outputTokens": 510,
+                  "cacheReadTokens": 40960,
+                  "cacheWriteTokens": 0
+                }
+              }
+            }
+          },
+          "contextPressure": {
+            "ver": 4,
+            "seq": 9777,
+            "val": {
+              "surfaceTokens": 32405,
+              "contextWindow": 262144,
+              "pressureTokens": 43222,
+              "sampledSurfaceTokens": 32025
+            }
+          },
+          "contextBreakdown": {
+            "ver": 2,
+            "seq": 9777,
+            "val": {
+              "systemTokens": 1508,
+              "toolsTokens": 6376,
+              "messageTokens": 32405
+            }
+          },
+          "permissions": {
+            "ver": 1,
+            "seq": 9777,
+            "val": {
+              "preset": "workspace-write",
+              "sandbox": "workspace-write",
+              "approval": "ask"
+            }
+          },
+          "sessionListMetadata": {
+            "ver": 1,
+            "seq": 9777,
+            "val": {
+              "blank": false,
+              "lastPromptAt": 1788192760928
+            }
+          },
+          "imageLimits": {
+            "ver": 1,
+            "seq": 9777,
+            "val": null
+          },
+          "todos": {
+            "ver": 2,
+            "seq": 9777,
+            "val": null
+          },
+          "plan": {
+            "ver": 1,
+            "seq": 9777,
+            "val": {
+              "active": false,
+              "wanted": null
+            }
+          }
+        }
+      },
+      "session-1bf52bd0-ca1b-40d2-8a1a-bcfa6c7eab1d": {
+        "identity": {
+          "createdAt": 1788193776943,
+          "cwd": "/home/kidxx/git/ai-free-key-hunter"
+        },
+        "rows": {
+          "title": {
+            "ver": 1,
+            "seq": 127977,
+            "val": "ai-free-key-hunter项目初始开发"
+          },
+          "goal": {
+            "ver": 4,
+            "seq": 127977,
+            "val": {
+              "goal": {
+                "id": "goal-68097bec-87c0-49b7-a6a6-0af7b9060e37",
+                "revision": 2,
+                "objective": "根据 /home/kidxx/git/evolution/主线任务/个人项目/AI‑Free‑Key‑Hunter.md 需求文档，在 /home/kidxx/git/ai-free-key-hunter 从零完成 AI-Free-Key-Hunter 全栈 Web 项目开发：Node.js+TypeScript+Fastify+SQLite+任务队列后端，React+TS+Vite+Tailwind+shadcn-ui 前端，实现免费模型抓取、自动注册获取 API Key、GitHub 泄露 Key 搜索、批量测试、Dashboard、任务队列、设置等全部页面与模块，提供 Docker 部署与 README，并完成构建验证与测试。",
+                "phase": "complete",
+                "maxGoalRounds": 20
+              },
+              "roundsStarted": 0,
+              "createdAt": 1788194212824,
+              "updatedAt": 1788207878663
+            }
+          },
+          "sessionStats": {
+            "ver": 1,
+            "seq": 127977,
+            "val": {
+              "turns": 22,
+              "steps": 210,
+              "llmMs": 3257258,
+              "toolMs": 2231077,
+              "ttftMs": 2039700,
+              "ttftSteps": 196,
+              "decodeMs": 1217558,
+              "decodeTokens": 158170,
+              "lastTurn": 22,
+              "openStep": null,
+              "pendingCalls": {}
+            }
+          },
+          "subagentTiming": {
+            "ver": 2,
+            "seq": 127977,
+            "val": {
+              "descriptorSeen": false,
+              "settledMs": 0
+            }
+          },
+          "subagent": {
+            "ver": 2,
+            "seq": 127977,
+            "val": {}
+          },
+          "tokenUsage": {
+            "ver": 1,
+            "seq": 127977,
+            "val": {
+              "totals": {
+                "uncachedInputTokens": 2201594,
+                "outputTokens": 158170,
+                "cacheReadTokens": 20875904,
+                "cacheWriteTokens": 0
+              },
+              "last": {
+                "turn": 22,
+                "step": 2,
+                "buckets": {
+                  "uncachedInputTokens": 0,
+                  "outputTokens": 0,
+                  "cacheReadTokens": 0,
+                  "cacheWriteTokens": 0
+                }
+              }
+            }
+          },
+          "contextPressure": {
+            "ver": 4,
+            "seq": 127977,
+            "val": {
+              "surfaceTokens": 157224,
+              "contextWindow": 262144,
+              "pressureTokens": 0,
+              "sampledSurfaceTokens": 157224
+            }
+          },
+          "contextBreakdown": {
+            "ver": 2,
+            "seq": 127977,
+            "val": {
+              "systemTokens": 1509,
+              "toolsTokens": 6376,
+              "messageTokens": 157224
+            }
+          },
+          "permissions": {
+            "ver": 1,
+            "seq": 127977,
+            "val": {
+              "preset": "danger-full-access",
+              "sandbox": "danger-full-access",
+              "approval": "never"
+            }
+          },
+          "sessionListMetadata": {
+            "ver": 1,
+            "seq": 127977,
+            "val": {
+              "blank": false,
+              "lastPromptAt": 1788891443341
+            }
+          },
+          "imageLimits": {
+            "ver": 1,
+            "seq": 127977,
+            "val": null
+          },
+          "todos": {
+            "ver": 2,
+            "seq": 127977,
+            "val": null
+          },
+          "plan": {
+            "ver": 1,
+            "seq": 127977,
+            "val": {
+              "active": false,
+              "wanted": null
+            }
+          }
+        }
+      },
+      "session-e2da7a21-b500-4bda-b91c-fdc8f7d72355": {
+        "identity": {
+          "createdAt": 1788209040111,
+          "cwd": "/home/kidxx/git/ai-free-key-hunter"
+        },
+        "rows": {
+          "title": {
+            "ver": 1,
+            "seq": 93,
+            "val": "你是什么模型"
+          },
+          "goal": {
+            "ver": 4,
+            "seq": 93,
+            "val": null
+          },
+          "sessionStats": {
+            "ver": 1,
+            "seq": 93,
+            "val": {
+              "turns": 7,
+              "steps": 7,
+              "llmMs": 3993,
+              "toolMs": 0,
+              "ttftMs": 3782,
+              "ttftSteps": 1,
+              "decodeMs": 211,
+              "decodeTokens": 41,
+              "lastTurn": 7,
+              "openStep": null,
+              "pendingCalls": {}
+            }
+          },
+          "subagentTiming": {
+            "ver": 2,
+            "seq": 93,
+            "val": {
+              "descriptorSeen": false,
+              "settledMs": 0
+            }
+          },
+          "subagent": {
+            "ver": 2,
+            "seq": 93,
+            "val": {}
+          },
+          "tokenUsage": {
+            "ver": 1,
+            "seq": 93,
+            "val": {
+              "totals": {
+                "uncachedInputTokens": 7312,
+                "outputTokens": 41,
+                "cacheReadTokens": 0,
+                "cacheWriteTokens": 0
+              },
+              "last": {
+                "turn": 7,
+                "step": 1,
+                "buckets": {
+                  "uncachedInputTokens": 0,
+                  "outputTokens": 0,
+                  "cacheReadTokens": 0,
+                  "cacheWriteTokens": 0
+                }
+              }
+            }
+          },
+          "contextPressure": {
+            "ver": 4,
+            "seq": 93,
+            "val": {
+              "surfaceTokens": 228,
+              "contextWindow": 262144,
+              "pressureTokens": 0,
+              "sampledSurfaceTokens": 228
+            }
+          },
+          "contextBreakdown": {
+            "ver": 2,
+            "seq": 93,
+            "val": {
+              "systemTokens": 1509,
+              "toolsTokens": 6376,
+              "messageTokens": 228
+            }
+          },
+          "permissions": {
+            "ver": 1,
+            "seq": 93,
+            "val": {
+              "preset": "workspace-write",
+              "sandbox": "workspace-write",
+              "approval": "ask"
+            }
+          },
+          "sessionListMetadata": {
+            "ver": 1,
+            "seq": 93,
+            "val": {
+              "blank": false,
+              "lastPromptAt": 1788555992478
+            }
+          },
+          "imageLimits": {
+            "ver": 1,
+            "seq": 93,
+            "val": null
+          },
+          "todos": {
+            "ver": 2,
+            "seq": 93,
+            "val": null
+          },
+          "plan": {
+            "ver": 1,
+            "seq": 93,
+            "val": {
+              "active": false,
+              "wanted": null
+            }
+          }
+        }
+      },
+      "session-74541f8d-6dc1-48aa-a2de-0824431ce562": {
+        "identity": {
+          "createdAt": 1788556012141,
+          "cwd": "/home/kidxx/git/ai-free-key-hunter"
+        },
+        "rows": {
+          "title": {
+            "ver": 1,
+            "seq": 64,
+            "val": "你是什么模型"
+          },
+          "goal": {
+            "ver": 4,
+            "seq": 64,
+            "val": null
+          },
+          "sessionStats": {
+            "ver": 1,
+            "seq": 64,
+            "val": {
+              "turns": 5,
+              "steps": 5,
+              "llmMs": 0,
+              "toolMs": 0,
+              "ttftMs": 0,
+              "ttftSteps": 0,
+              "decodeMs": 0,
+              "decodeTokens": 0,
+              "lastTurn": 5,
+              "openStep": null,
+              "pendingCalls": {}
+            }
+          },
+          "subagentTiming": {
+            "ver": 2,
+            "seq": 64,
+            "val": {
+              "descriptorSeen": false,
+              "settledMs": 0
+            }
+          },
+          "subagent": {
+            "ver": 2,
+            "seq": 64,
+            "val": {}
+          },
+          "tokenUsage": {
+            "ver": 1,
+            "seq": 64,
+            "val": {
+              "totals": {
+                "uncachedInputTokens": 0,
+                "outputTokens": 0,
+                "cacheReadTokens": 0,
+                "cacheWriteTokens": 0
+              },
+              "last": {
+                "turn": 5,
+                "step": 1,
+                "buckets": {
+                  "uncachedInputTokens": 0,
+                  "outputTokens": 0,
+                  "cacheReadTokens": 0,
+                  "cacheWriteTokens": 0
+                }
+              }
+            }
+          },
+          "contextPressure": {
+            "ver": 4,
+            "seq": 64,
+            "val": {
+              "surfaceTokens": 177,
+              "contextWindow": 262144,
+              "pressureTokens": 0,
+              "sampledSurfaceTokens": 177
+            }
+          },
+          "contextBreakdown": {
+            "ver": 2,
+            "seq": 64,
+            "val": {
+              "systemTokens": 1509,
+              "toolsTokens": 6376,
+              "messageTokens": 177
+            }
+          },
+          "permissions": {
+            "ver": 1,
+            "seq": 64,
+            "val": {
+              "preset": "workspace-write",
+              "sandbox": "workspace-write",
+              "approval": "ask"
+            }
+          },
+          "sessionListMetadata": {
+            "ver": 1,
+            "seq": 64,
+            "val": {
+              "blank": false,
+              "lastPromptAt": 1788557132852
+            }
+          },
+          "imageLimits": {
+            "ver": 1,
+            "seq": 64,
+            "val": null
+          },
+          "todos": {
+            "ver": 2,
+            "seq": 64,
+            "val": null
+          },
+          "plan": {
+            "ver": 1,
+            "seq": 64,
+            "val": {
+              "active": false,
+              "wanted": null
+            }
+          }
+        }
+      },
+      "session-3d20dce5-9336-49be-9225-1ae5ea3bd653": {
+        "identity": {
+          "createdAt": 1788556056668,
+          "cwd": "/home/kidxx/git/ai-free-key-hunter"
+        },
+        "rows": {
+          "title": {
+            "ver": 1,
+            "seq": 19,
+            "val": "你是什么模型"
+          },
+          "goal": {
+            "ver": 4,
+            "seq": 19,
+            "val": null
+          },
+          "sessionStats": {
+            "ver": 1,
+            "seq": 19,
+            "val": {
+              "turns": 1,
+              "steps": 1,
+              "llmMs": 0,
+              "toolMs": 0,
+              "ttftMs": 0,
+              "ttftSteps": 0,
+              "decodeMs": 0,
+              "decodeTokens": 0,
+              "lastTurn": 1,
+              "openStep": null,
+              "pendingCalls": {}
+            }
+          },
+          "subagentTiming": {
+            "ver": 2,
+            "seq": 19,
+            "val": {
+              "descriptorSeen": false,
+              "settledMs": 0
+            }
+          },
+          "subagent": {
+            "ver": 2,
+            "seq": 19,
+            "val": {}
+          },
+          "tokenUsage": {
+            "ver": 1,
+            "seq": 19,
+            "val": {
+              "totals": {
+                "uncachedInputTokens": 0,
+                "outputTokens": 0,
+                "cacheReadTokens": 0,
+                "cacheWriteTokens": 0
+              },
+              "last": {
+                "turn": 1,
+                "step": 1,
+                "buckets": {
+                  "uncachedInputTokens": 0,
+                  "outputTokens": 0,
+                  "cacheReadTokens": 0,
+                  "cacheWriteTokens": 0
+                }
+              }
+            }
+          },
+          "contextPressure": {
+            "ver": 4,
+            "seq": 19,
+            "val": {
+              "surfaceTokens": 137,
+              "contextWindow": 262144,
+              "pressureTokens": 0,
+              "sampledSurfaceTokens": 137
+            }
+          },
+          "contextBreakdown": {
+            "ver": 2,
+            "seq": 19,
+            "val": {
+              "systemTokens": 1509,
+              "toolsTokens": 6376,
+              "messageTokens": 137
+            }
+          },
+          "permissions": {
+            "ver": 1,
+            "seq": 19,
+            "val": {
+              "preset": "workspace-write",
+              "sandbox": "workspace-write",
+              "approval": "ask"
+            }
+          },
+          "sessionListMetadata": {
+            "ver": 1,
+            "seq": 19,
+            "val": {
+              "blank": false,
+              "lastPromptAt": 1788557287758
+            }
+          },
+          "imageLimits": {
+            "ver": 1,
+            "seq": 19,
+            "val": null
+          },
+          "todos": {
+            "ver": 2,
+            "seq": 19,
+            "val": null
+          },
+          "plan": {
+            "ver": 1,
+            "seq": 19,
+            "val": {
+              "active": false,
+              "wanted": null
+            }
+          }
+        }
+      },
+      "session-dbcd80eb-0e13-4d92-9afc-091b2fb9a711": {
+        "identity": {
+          "createdAt": 1788556585102,
+          "cwd": "/home/kidxx/git/deepseek-harness"
+        },
+        "rows": {
+          "title": {
+            "ver": 1,
+            "seq": 196,
+            "val": "排查 DeepseekHarness Gemini 模型配置问题"
+          },
+          "goal": {
+            "ver": 4,
+            "seq": 196,
+            "val": null
+          },
+          "sessionStats": {
+            "ver": 1,
+            "seq": 196,
+            "val": {
+              "turns": 3,
+              "steps": 15,
+              "llmMs": 27872,
+              "toolMs": 25819,
+              "ttftMs": 27644,
+              "ttftSteps": 12,
+              "decodeMs": 228,
+              "decodeTokens": 374,
+              "lastTurn": 3,
+              "openStep": null,
+              "pendingCalls": {}
+            }
+          },
+          "subagentTiming": {
+            "ver": 2,
+            "seq": 196,
+            "val": {
+              "descriptorSeen": false,
+              "settledMs": 0
+            }
+          },
+          "subagent": {
+            "ver": 2,
+            "seq": 196,
+            "val": {}
+          },
+          "tokenUsage": {
+            "ver": 1,
+            "seq": 196,
+            "val": {
+              "totals": {
+                "uncachedInputTokens": 121933,
+                "outputTokens": 374,
+                "cacheReadTokens": 252494,
+                "cacheWriteTokens": 0
+              },
+              "last": {
+                "turn": 3,
+                "step": 7,
+                "buckets": {
+                  "uncachedInputTokens": 0,
+                  "outputTokens": 0,
+                  "cacheReadTokens": 0,
+                  "cacheWriteTokens": 0
+                }
+              }
+            }
+          },
+          "contextPressure": {
+            "ver": 4,
+            "seq": 196,
+            "val": {
+              "surfaceTokens": 35451,
+              "contextWindow": 1048576,
+              "pressureTokens": 0,
+              "sampledSurfaceTokens": 35451
+            }
+          },
+          "contextBreakdown": {
+            "ver": 2,
+            "seq": 196,
+            "val": {
+              "systemTokens": 1508,
+              "toolsTokens": 6376,
+              "messageTokens": 35451
+            }
+          },
+          "permissions": {
+            "ver": 1,
+            "seq": 196,
+            "val": {
+              "preset": "workspace-write",
+              "sandbox": "workspace-write",
+              "approval": "ask"
+            }
+          },
+          "sessionListMetadata": {
+            "ver": 1,
+            "seq": 196,
+            "val": {
+              "blank": false,
+              "lastPromptAt": 1788556986716
+            }
+          },
+          "imageLimits": {
+            "ver": 1,
+            "seq": 196,
+            "val": null
+          },
+          "todos": {
+            "ver": 2,
+            "seq": 196,
+            "val": null
+          },
+          "plan": {
+            "ver": 1,
+            "seq": 196,
+            "val": {
+              "active": false,
+              "wanted": null
+            }
+          }
+        }
+      },
+      "session-898b2aad-e7f0-4fa8-a490-f8784fab014d": {
+        "identity": {
+          "createdAt": 1788557529672,
+          "cwd": "/home/kidxx/git/deepseek-harness"
+        },
+        "rows": {
+          "title": {
+            "ver": 1,
+            "seq": 37,
+            "val": "你是什么模型"
+          },
+          "goal": {
+            "ver": 4,
+            "seq": 37,
+            "val": null
+          },
+          "sessionStats": {
+            "ver": 1,
+            "seq": 37,
+            "val": {
+              "turns": 3,
+              "steps": 3,
+              "llmMs": 0,
+              "toolMs": 0,
+              "ttftMs": 0,
+              "ttftSteps": 0,
+              "decodeMs": 0,
+              "decodeTokens": 0,
+              "lastTurn": 3,
+              "openStep": null,
+              "pendingCalls": {}
+            }
+          },
+          "subagentTiming": {
+            "ver": 2,
+            "seq": 37,
+            "val": {
+              "descriptorSeen": false,
+              "settledMs": 0
+            }
+          },
+          "subagent": {
+            "ver": 2,
+            "seq": 37,
+            "val": {}
+          },
+          "tokenUsage": {
+            "ver": 1,
+            "seq": 37,
+            "val": {
+              "totals": {
+                "uncachedInputTokens": 0,
+                "outputTokens": 0,
+                "cacheReadTokens": 0,
+                "cacheWriteTokens": 0
+              },
+              "last": {
+                "turn": 3,
+                "step": 1,
+                "buckets": {
+                  "uncachedInputTokens": 0,
+                  "outputTokens": 0,
+                  "cacheReadTokens": 0,
+                  "cacheWriteTokens": 0
+                }
+              }
+            }
+          },
+          "contextPressure": {
+            "ver": 4,
+            "seq": 37,
+            "val": {
+              "surfaceTokens": 30,
+              "contextWindow": 32768,
+              "pressureTokens": 0,
+              "sampledSurfaceTokens": 30
+            }
+          },
+          "contextBreakdown": {
+            "ver": 2,
+            "seq": 37,
+            "val": {
+              "systemTokens": 16,
+              "toolsTokens": 812,
+              "messageTokens": 30
+            }
+          },
+          "permissions": {
+            "ver": 1,
+            "seq": 37,
+            "val": {
+              "preset": "workspace-write",
+              "sandbox": "workspace-write",
+              "approval": "ask"
+            }
+          },
+          "sessionListMetadata": {
+            "ver": 1,
+            "seq": 37,
+            "val": {
+              "blank": false,
+              "lastPromptAt": 1788557997877
+            }
+          },
+          "imageLimits": {
+            "ver": 1,
+            "seq": 37,
+            "val": null
+          },
+          "todos": {
+            "ver": 2,
+            "seq": 37,
+            "val": null
+          },
+          "plan": {
+            "ver": 1,
+            "seq": 37,
+            "val": {
+              "active": false,
+              "wanted": null
+            }
+          }
+        }
+      },
+      "session-ef4d95dc-a446-4982-b0cb-f4ee69bf7056": {
+        "identity": {
+          "createdAt": 1788558237141,
+          "cwd": "/home/kidxx/git/deepseek-harness"
+        },
+        "rows": {
+          "title": {
+            "ver": 1,
+            "seq": 24,
+            "val": "你是什么模型"
+          },
+          "goal": {
+            "ver": 4,
+            "seq": 24,
+            "val": null
+          },
+          "sessionStats": {
+            "ver": 1,
+            "seq": 24,
+            "val": {
+              "turns": 1,
+              "steps": 1,
+              "llmMs": 4493,
+              "toolMs": 0,
+              "ttftMs": 4476,
+              "ttftSteps": 1,
+              "decodeMs": 17,
+              "decodeTokens": 0,
+              "lastTurn": 1,
+              "openStep": null,
+              "pendingCalls": {}
+            }
+          },
+          "subagentTiming": {
+            "ver": 2,
+            "seq": 24,
+            "val": {
+              "descriptorSeen": false,
+              "settledMs": 0
+            }
+          },
+          "subagent": {
+            "ver": 2,
+            "seq": 24,
+            "val": {}
+          },
+          "tokenUsage": {
+            "ver": 1,
+            "seq": 24,
+            "val": {
+              "totals": {
+                "uncachedInputTokens": 0,
+                "outputTokens": 0,
+                "cacheReadTokens": 0,
+                "cacheWriteTokens": 0
+              },
+              "last": {
+                "turn": 1,
+                "step": 1,
+                "buckets": {
+                  "uncachedInputTokens": 0,
+                  "outputTokens": 0,
+                  "cacheReadTokens": 0,
+                  "cacheWriteTokens": 0
+                }
+              }
+            }
+          },
+          "contextPressure": {
+            "ver": 4,
+            "seq": 24,
+            "val": {
+              "surfaceTokens": 5338,
+              "contextWindow": 262144,
+              "pressureTokens": 0,
+              "sampledSurfaceTokens": 5312
+            }
+          },
+          "contextBreakdown": {
+            "ver": 2,
+            "seq": 24,
+            "val": {
+              "systemTokens": 1508,
+              "toolsTokens": 6376,
+              "messageTokens": 5338
+            }
+          },
+          "permissions": {
+            "ver": 1,
+            "seq": 24,
+            "val": {
+              "preset": "workspace-write",
+              "sandbox": "workspace-write",
+              "approval": "ask"
+            }
+          },
+          "sessionListMetadata": {
+            "ver": 1,
+            "seq": 24,
+            "val": {
+              "blank": false,
+              "lastPromptAt": 1788562868199
+            }
+          },
+          "imageLimits": {
+            "ver": 1,
+            "seq": 24,
+            "val": null
+          },
+          "todos": {
+            "ver": 2,
+            "seq": 24,
+            "val": null
+          },
+          "plan": {
+            "ver": 1,
+            "seq": 24,
+            "val": {
+              "active": false,
+              "wanted": null
+            }
+          }
+        }
+      },
+      "session-e9430c13-43e8-4199-b8be-229a1afccb4d": {
+        "identity": {
+          "createdAt": 1788558254599,
+          "cwd": "/home/kidxx/git/yo"
+        },
+        "rows": {
+          "title": {
+            "ver": 1,
+            "seq": 18,
+            "val": "你是什么模型"
+          },
+          "goal": {
+            "ver": 4,
+            "seq": 18,
+            "val": null
+          },
+          "sessionStats": {
+            "ver": 1,
+            "seq": 18,
+            "val": {
+              "turns": 1,
+              "steps": 1,
+              "llmMs": 0,
+              "toolMs": 0,
+              "ttftMs": 0,
+              "ttftSteps": 0,
+              "decodeMs": 0,
+              "decodeTokens": 0,
+              "lastTurn": 1,
+              "openStep": null,
+              "pendingCalls": {}
+            }
+          },
+          "subagentTiming": {
+            "ver": 2,
+            "seq": 18,
+            "val": {
+              "descriptorSeen": false,
+              "settledMs": 0
+            }
+          },
+          "subagent": {
+            "ver": 2,
+            "seq": 18,
+            "val": {}
+          },
+          "tokenUsage": {
+            "ver": 1,
+            "seq": 18,
+            "val": {
+              "totals": {
+                "uncachedInputTokens": 0,
+                "outputTokens": 0,
+                "cacheReadTokens": 0,
+                "cacheWriteTokens": 0
+              },
+              "last": {
+                "turn": 1,
+                "step": 1,
+                "buckets": {
+                  "uncachedInputTokens": 0,
+                  "outputTokens": 0,
+                  "cacheReadTokens": 0,
+                  "cacheWriteTokens": 0
+                }
+              }
+            }
+          },
+          "contextPressure": {
+            "ver": 4,
+            "seq": 18,
+            "val": {
+              "surfaceTokens": 133,
+              "contextWindow": 262144,
+              "pressureTokens": 0,
+              "sampledSurfaceTokens": 133
+            }
+          },
+          "contextBreakdown": {
+            "ver": 2,
+            "seq": 18,
+            "val": {
+              "systemTokens": 1505,
+              "toolsTokens": 6376,
+              "messageTokens": 133
+            }
+          },
+          "permissions": {
+            "ver": 1,
+            "seq": 18,
+            "val": {
+              "preset": "workspace-write",
+              "sandbox": "workspace-write",
+              "approval": "ask"
+            }
+          },
+          "sessionListMetadata": {
+            "ver": 1,
+            "seq": 18,
+            "val": {
+              "blank": false,
+              "lastPromptAt": 1788558270797
+            }
+          },
+          "imageLimits": {
+            "ver": 1,
+            "seq": 18,
+            "val": null
+          },
+          "todos": {
+            "ver": 2,
+            "seq": 18,
+            "val": null
+          },
+          "plan": {
+            "ver": 1,
+            "seq": 18,
+            "val": {
+              "active": false,
+              "wanted": null
+            }
+          }
+        }
+      },
+      "session-b920b8df-bbdb-4b84-ae05-21b5f49c7733": {
+        "identity": {
+          "createdAt": 1788563139225,
+          "cwd": "/home/kidxx/git/yo"
+        },
+        "rows": {
+          "title": {
+            "ver": 1,
+            "seq": 258,
+            "val": "你看下现在项目完成进度"
+          },
+          "goal": {
+            "ver": 4,
+            "seq": 258,
+            "val": null
+          },
+          "sessionStats": {
+            "ver": 1,
+            "seq": 258,
+            "val": {
+              "turns": 12,
+              "steps": 15,
+              "llmMs": 22882,
+              "toolMs": 395,
+              "ttftMs": 22819,
+              "ttftSteps": 4,
+              "decodeMs": 63,
+              "decodeTokens": 0,
+              "lastTurn": 12,
+              "openStep": null,
+              "pendingCalls": {}
+            }
+          },
+          "subagentTiming": {
+            "ver": 2,
+            "seq": 258,
+            "val": {
+              "descriptorSeen": false,
+              "settledMs": 0
+            }
+          },
+          "subagent": {
+            "ver": 2,
+            "seq": 258,
+            "val": {}
+          },
+          "tokenUsage": {
+            "ver": 1,
+            "seq": 258,
+            "val": {
+              "totals": {
+                "uncachedInputTokens": 0,
+                "outputTokens": 0,
+                "cacheReadTokens": 0,
+                "cacheWriteTokens": 0
+              },
+              "last": {
+                "turn": 12,
+                "step": 1,
+                "buckets": {
+                  "uncachedInputTokens": 0,
+                  "outputTokens": 0,
+                  "cacheReadTokens": 0,
+                  "cacheWriteTokens": 0
+                }
+              }
+            }
+          },
+          "contextPressure": {
+            "ver": 4,
+            "seq": 258,
+            "val": {
+              "surfaceTokens": 1631,
+              "contextWindow": 262144,
+              "pressureTokens": 0,
+              "sampledSurfaceTokens": 1631
+            }
+          },
+          "contextBreakdown": {
+            "ver": 2,
+            "seq": 258,
+            "val": {
+              "systemTokens": 1505,
+              "toolsTokens": 6376,
+              "messageTokens": 1631
+            }
+          },
+          "permissions": {
+            "ver": 1,
+            "seq": 258,
+            "val": {
+              "preset": "workspace-write",
+              "sandbox": "workspace-write",
+              "approval": "ask"
+            }
+          },
+          "sessionListMetadata": {
+            "ver": 1,
+            "seq": 258,
+            "val": {
+              "blank": false,
+              "lastPromptAt": 1788890386050
+            }
+          },
+          "imageLimits": {
+            "ver": 1,
+            "seq": 258,
+            "val": null
+          },
+          "todos": {
+            "ver": 2,
+            "seq": 258,
+            "val": null
+          },
+          "plan": {
+            "ver": 1,
+            "seq": 258,
+            "val": {
+              "active": false,
+              "wanted": null
+            }
+          }
+        }
+      },
+      "session-64933fdf-777c-47f5-a56b-b8cdb4b772c8": {
+        "identity": {
+          "createdAt": 1788891616537,
+          "cwd": "/home/kidxx/git/deepseek-harness"
+        },
+        "rows": {
+          "title": {
+            "ver": 1,
+            "seq": 5151,
+            "val": "我现在想修改deepseek-harness项目"
+          },
+          "goal": {
+            "ver": 4,
+            "seq": 5151,
+            "val": null
+          },
+          "sessionStats": {
+            "ver": 1,
+            "seq": 5151,
+            "val": {
+              "turns": 9,
+              "steps": 89,
+              "llmMs": 3342308,
+              "toolMs": 1630412,
+              "ttftMs": 988670,
+              "ttftSteps": 83,
+              "decodeMs": 2353638,
+              "decodeTokens": 87926,
+              "lastTurn": 9,
+              "openStep": {
+                "turn": 9,
+                "step": 4,
+                "startTime": 1789307321858,
+                "firstTokenTime": null
+              },
+              "pendingCalls": {}
+            }
+          },
+          "subagentTiming": {
+            "ver": 2,
+            "seq": 5151,
+            "val": {
+              "descriptorSeen": false,
+              "settledMs": 0,
+              "pendingTurnStart": 1789307118322
+            }
+          },
+          "subagent": {
+            "ver": 2,
+            "seq": 5151,
+            "val": {}
+          },
+          "tokenUsage": {
+            "ver": 1,
+            "seq": 5151,
+            "val": {
+              "totals": {
+                "uncachedInputTokens": 2218919,
+                "outputTokens": 87926,
+                "cacheReadTokens": 0,
+                "cacheWriteTokens": 0
+              },
+              "last": {
+                "turn": 9,
+                "step": 3,
+                "buckets": {
+                  "uncachedInputTokens": 41413,
+                  "outputTokens": 326,
+                  "cacheReadTokens": 0,
+                  "cacheWriteTokens": 0
+                }
+              }
+            }
+          },
+          "contextPressure": {
+            "ver": 4,
+            "seq": 5151,
+            "val": {
+              "surfaceTokens": 90329,
+              "contextWindow": 262144,
+              "pressureTokens": 41413,
+              "sampledSurfaceTokens": 89759
+            }
+          },
+          "contextBreakdown": {
+            "ver": 2,
+            "seq": 5151,
+            "val": {
+              "systemTokens": 1508,
+              "toolsTokens": 6376,
+              "messageTokens": 90329
+            }
+          },
+          "permissions": {
+            "ver": 1,
+            "seq": 5151,
+            "val": {
+              "preset": "danger-full-access",
+              "sandbox": "danger-full-access",
+              "approval": "never"
+            }
+          },
+          "sessionListMetadata": {
+            "ver": 1,
+            "seq": 5151,
+            "val": {
+              "blank": false,
+              "lastPromptAt": 1789307118426
+            }
+          },
+          "imageLimits": {
+            "ver": 1,
+            "seq": 5151,
+            "val": null
+          },
+          "todos": {
+            "ver": 2,
+            "seq": 5151,
+            "val": [
+              {
+                "content": "检查 storages/attachments/profiles 是否还有项目轨迹数据",
+                "status": "in_progress"
+              },
+              {
+                "content": "复制 5 个会话到仓库 dsh-sessions/ 并验证 zstd 完整性",
+                "status": "pending"
+              },
+              {
+                "content": "写 dsh-sessions/README 说明来源与刷新方式",
+                "status": "pending"
+              },
+              {
+                "content": "提交会话归档并双推 GitHub + Gogs",
+                "status": "pending"
+              },
+              {
+                "content": "验证双远端同步结果",
+                "status": "pending"
+              }
+            ]
+          },
+          "plan": {
+            "ver": 1,
+            "seq": 5151,
+            "val": {
+              "active": false,
+              "wanted": null
+            }
+          }
+        }
+      }
+    }
+  }
+}

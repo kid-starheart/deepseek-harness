@@ -1,0 +1,68 @@
+{
+  "unit": {
+    "name": "workspace",
+    "version": 2
+  },
+  "global": {
+    "initialized": true,
+    "workspaceIds": [
+      "dd1b510b-099d-44ee-b552-382331ef80f1",
+      "88b0f80d-ea1a-4ed1-8b54-ab37fdfaf587",
+      "684ac58e-6b7e-48bc-952a-1f00e6a08e2c"
+    ],
+    "archivedSessionIds": [
+      "session-eac6781a-4170-4de3-8fe5-0310e5d5c36e",
+      "session-3ee92611-dcea-4b16-ad63-dfd88f976328",
+      "session-e2da7a21-b500-4bda-b91c-fdc8f7d72355",
+      "session-74541f8d-6dc1-48aa-a2de-0824431ce562",
+      "session-898b2aad-e7f0-4fa8-a490-f8784fab014d",
+      "session-e9430c13-43e8-4199-b8be-229a1afccb4d",
+      "session-3d20dce5-9336-49be-9225-1ae5ea3bd653",
+      "session-b920b8df-bbdb-4b84-ae05-21b5f49c7733",
+      "session-ef4d95dc-a446-4982-b0cb-f4ee69bf7056",
+      "session-dbcd80eb-0e13-4d92-9afc-091b2fb9a711"
+    ]
+  },
+  "tables": {
+    "workspaces": {
+      "684ac58e-6b7e-48bc-952a-1f00e6a08e2c": {
+        "path": "/home/kidxx/git/yo",
+        "title": "yo",
+        "sessionIds": [
+          "session-b920b8df-bbdb-4b84-ae05-21b5f49c7733",
+          "session-e9430c13-43e8-4199-b8be-229a1afccb4d",
+          "session-3ee92611-dcea-4b16-ad63-dfd88f976328",
+          "session-eac6781a-4170-4de3-8fe5-0310e5d5c36e",
+          "session-b15069dd-590f-431c-a5ae-2731608ed333"
+        ],
+        "createdAt": "2026-08-16T08:49:20.283Z",
+        "updatedAt": "2026-09-04T23:05:39.257Z"
+      },
+      "88b0f80d-ea1a-4ed1-8b54-ab37fdfaf587": {
+        "path": "/home/kidxx/git/deepseek-harness",
+        "title": "deepseek-harness",
+        "sessionIds": [
+          "session-64933fdf-777c-47f5-a56b-b8cdb4b772c8",
+          "session-ef4d95dc-a446-4982-b0cb-f4ee69bf7056",
+          "session-898b2aad-e7f0-4fa8-a490-f8784fab014d",
+          "session-dbcd80eb-0e13-4d92-9afc-091b2fb9a711",
+          "session-ce70365d-bfcf-4d99-9f82-bc54311eebc7"
+        ],
+        "createdAt": "2026-08-31T16:10:24.979Z",
+        "updatedAt": "2026-09-08T18:20:16.567Z"
+      },
+      "dd1b510b-099d-44ee-b552-382331ef80f1": {
+        "path": "/home/kidxx/git/ai-free-key-hunter",
+        "title": "ai-free-key-hunter",
+        "sessionIds": [
+          "session-3d20dce5-9336-49be-9225-1ae5ea3bd653",
+          "session-74541f8d-6dc1-48aa-a2de-0824431ce562",
+          "session-e2da7a21-b500-4bda-b91c-fdc8f7d72355",
+          "session-1bf52bd0-ca1b-40d2-8a1a-bcfa6c7eab1d"
+        ],
+        "createdAt": "2026-08-31T16:29:36.665Z",
+        "updatedAt": "2026-09-04T21:07:36.689Z"
+      }
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "unit": {
+    "name": "message_feedback",
+    "version": 0
+  },
+  "global": null,
+  "tables": {
+    "sessions": {
+      "session-1bf52bd0-ca1b-40d2-8a1a-bcfa6c7eab1d": {
+        "session": {
+          "createdAt": 1788193776943,
+          "cwd": "/home/kidxx/git/ai-free-key-hunter"
+        },
+        "items": [
+          {
+            "messageId": "910524d8-a640-42fa-96f5-ec857144899f",
+            "rating": "positive",
+            "version": "272ef34a-78dd-4344-aa1d-64f97d26bb86",
+            "createdAt": 1788367707495,
+            "updatedAt": 1788367707495
+          }
+        ]
+      }
+    }
+  }
+}
