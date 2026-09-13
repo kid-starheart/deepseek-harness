@@ -1659,57 +1659,63 @@
         "rows": {
           "title": {
             "ver": 1,
-            "seq": 18735,
+            "seq": 19100,
             "val": "我现在想修改deepseek-harness项目"
           },
           "goal": {
             "ver": 4,
-            "seq": 18735,
+            "seq": 19100,
             "val": null
           },
           "sessionStats": {
             "ver": 1,
-            "seq": 18735,
+            "seq": 19100,
             "val": {
-              "turns": 18,
-              "steps": 440,
-              "llmMs": 10931886,
-              "toolMs": 9829448,
-              "ttftMs": 6441828,
-              "ttftSteps": 428,
-              "decodeMs": 4490058,
-              "decodeTokens": 187164,
-              "lastTurn": 18,
-              "openStep": null,
+              "turns": 19,
+              "steps": 464,
+              "llmMs": 11139332,
+              "toolMs": 9839529,
+              "ttftMs": 6624805,
+              "ttftSteps": 452,
+              "decodeMs": 4514527,
+              "decodeTokens": 189696,
+              "lastTurn": 19,
+              "openStep": {
+                "turn": 19,
+                "step": 25,
+                "startTime": 1789325585715,
+                "firstTokenTime": null
+              },
               "pendingCalls": {}
             }
           },
           "subagentTiming": {
             "ver": 2,
-            "seq": 18735,
+            "seq": 19100,
             "val": {
               "descriptorSeen": false,
-              "settledMs": 0
+              "settledMs": 0,
+              "pendingTurnStart": 1789325366049
             }
           },
           "subagent": {
             "ver": 2,
-            "seq": 18735,
+            "seq": 19100,
             "val": {}
           },
           "tokenUsage": {
             "ver": 1,
-            "seq": 18735,
+            "seq": 19100,
             "val": {
               "totals": {
-                "uncachedInputTokens": 24725863,
-                "outputTokens": 187164,
+                "uncachedInputTokens": 27046698,
+                "outputTokens": 189696,
                 "cacheReadTokens": 8919360,
                 "cacheWriteTokens": 0
               },
               "last": {
-                "turn": 18,
-                "step": 22,
+                "turn": 19,
+                "step": 25,
                 "buckets": {
                   "uncachedInputTokens": 0,
                   "outputTokens": 0,
@@ -1721,26 +1727,26 @@
           },
           "contextPressure": {
             "ver": 4,
-            "seq": 18735,
+            "seq": 19100,
             "val": {
-              "surfaceTokens": 111021,
+              "surfaceTokens": 117291,
               "contextWindow": 262144,
               "pressureTokens": 0,
-              "sampledSurfaceTokens": 111021
+              "sampledSurfaceTokens": 117291
             }
           },
           "contextBreakdown": {
             "ver": 2,
-            "seq": 18735,
+            "seq": 19100,
             "val": {
               "systemTokens": 1508,
               "toolsTokens": 6376,
-              "messageTokens": 111021
+              "messageTokens": 117291
             }
           },
           "permissions": {
             "ver": 1,
-            "seq": 18735,
+            "seq": 19100,
             "val": {
               "preset": "danger-full-access",
               "sandbox": "danger-full-access",
@@ -1749,25 +1755,25 @@
           },
           "sessionListMetadata": {
             "ver": 1,
-            "seq": 18735,
+            "seq": 19100,
             "val": {
               "blank": false,
-              "lastPromptAt": 1789324734140
+              "lastPromptAt": 1789325366183
             }
           },
           "imageLimits": {
             "ver": 1,
-            "seq": 18735,
+            "seq": 19100,
             "val": null
           },
           "todos": {
             "ver": 2,
-            "seq": 18735,
+            "seq": 19100,
             "val": null
           },
           "plan": {
             "ver": 1,
-            "seq": 18735,
+            "seq": 19100,
             "val": {
               "active": false,
               "wanted": null
@@ -1895,34 +1901,34 @@
         "rows": {
           "title": {
             "ver": 1,
-            "seq": 2,
-            "val": null
+            "seq": 608,
+            "val": "我这机器kubuntu系统内存就4G，"
           },
           "goal": {
             "ver": 4,
-            "seq": 2,
+            "seq": 608,
             "val": null
           },
           "sessionStats": {
             "ver": 1,
-            "seq": 2,
+            "seq": 608,
             "val": {
-              "turns": 0,
-              "steps": 0,
-              "llmMs": 0,
-              "toolMs": 0,
-              "ttftMs": 0,
-              "ttftSteps": 0,
-              "decodeMs": 0,
-              "decodeTokens": 0,
-              "lastTurn": null,
+              "turns": 1,
+              "steps": 3,
+              "llmMs": 295701,
+              "toolMs": 542,
+              "ttftMs": 14707,
+              "ttftSteps": 2,
+              "decodeMs": 280994,
+              "decodeTokens": 13270,
+              "lastTurn": 1,
               "openStep": null,
               "pendingCalls": {}
             }
           },
           "subagentTiming": {
             "ver": 2,
-            "seq": 2,
+            "seq": 608,
             "val": {
               "descriptorSeen": false,
               "settledMs": 0
@@ -1930,41 +1936,53 @@
           },
           "subagent": {
             "ver": 2,
-            "seq": 2,
+            "seq": 608,
             "val": {}
           },
           "tokenUsage": {
             "ver": 1,
-            "seq": 2,
+            "seq": 608,
             "val": {
               "totals": {
-                "uncachedInputTokens": 0,
-                "outputTokens": 0,
+                "uncachedInputTokens": 16929,
+                "outputTokens": 13270,
                 "cacheReadTokens": 0,
                 "cacheWriteTokens": 0
               },
-              "last": null
+              "last": {
+                "turn": 1,
+                "step": 3,
+                "buckets": {
+                  "uncachedInputTokens": 0,
+                  "outputTokens": 0,
+                  "cacheReadTokens": 0,
+                  "cacheWriteTokens": 0
+                }
+              }
             }
           },
           "contextPressure": {
             "ver": 4,
-            "seq": 2,
+            "seq": 608,
             "val": {
-              "surfaceTokens": 0
+              "surfaceTokens": 11513,
+              "contextWindow": 262144,
+              "pressureTokens": 0,
+              "sampledSurfaceTokens": 11513
             }
           },
           "contextBreakdown": {
             "ver": 2,
-            "seq": 2,
+            "seq": 608,
             "val": {
-              "systemTokens": 0,
-              "toolsTokens": 0,
-              "messageTokens": 0
+              "systemTokens": 1507,
+              "toolsTokens": 6376,
+              "messageTokens": 11513
             }
           },
           "permissions": {
             "ver": 1,
-            "seq": 2,
+            "seq": 608,
             "val": {
               "preset": "workspace-write",
               "sandbox": "workspace-write",
@@ -1973,25 +1991,25 @@
           },
           "sessionListMetadata": {
             "ver": 1,
-            "seq": 2,
+            "seq": 608,
             "val": {
-              "blank": true,
-              "lastPromptAt": null
+              "blank": false,
+              "lastPromptAt": 1789325277051
             }
           },
           "imageLimits": {
             "ver": 1,
-            "seq": 2,
+            "seq": 608,
             "val": null
           },
           "todos": {
             "ver": 2,
-            "seq": 2,
+            "seq": 608,
             "val": null
           },
           "plan": {
             "ver": 1,
-            "seq": 2,
+            "seq": 608,
             "val": {
               "active": false,
               "wanted": null
