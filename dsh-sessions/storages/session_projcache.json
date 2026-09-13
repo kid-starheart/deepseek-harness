@@ -1659,31 +1659,31 @@
         "rows": {
           "title": {
             "ver": 1,
-            "seq": 5151,
+            "seq": 18035,
             "val": "我现在想修改deepseek-harness项目"
           },
           "goal": {
             "ver": 4,
-            "seq": 5151,
+            "seq": 18035,
             "val": null
           },
           "sessionStats": {
             "ver": 1,
-            "seq": 5151,
+            "seq": 18035,
             "val": {
-              "turns": 9,
-              "steps": 89,
-              "llmMs": 3342308,
-              "toolMs": 1630412,
-              "ttftMs": 988670,
-              "ttftSteps": 83,
-              "decodeMs": 2353638,
-              "decodeTokens": 87926,
-              "lastTurn": 9,
+              "turns": 17,
+              "steps": 412,
+              "llmMs": 10552645,
+              "toolMs": 9780534,
+              "ttftMs": 6272705,
+              "ttftSteps": 401,
+              "decodeMs": 4279940,
+              "decodeTokens": 177536,
+              "lastTurn": 17,
               "openStep": {
-                "turn": 9,
-                "step": 4,
-                "startTime": 1789307321858,
+                "turn": 17,
+                "step": 49,
+                "startTime": 1789324194203,
                 "firstTokenTime": null
               },
               "pendingCalls": {}
@@ -1691,34 +1691,34 @@
           },
           "subagentTiming": {
             "ver": 2,
-            "seq": 5151,
+            "seq": 18035,
             "val": {
               "descriptorSeen": false,
               "settledMs": 0,
-              "pendingTurnStart": 1789307118322
+              "pendingTurnStart": 1789322074813
             }
           },
           "subagent": {
             "ver": 2,
-            "seq": 5151,
+            "seq": 18035,
             "val": {}
           },
           "tokenUsage": {
             "ver": 1,
-            "seq": 5151,
+            "seq": 18035,
             "val": {
               "totals": {
-                "uncachedInputTokens": 2218919,
-                "outputTokens": 87926,
-                "cacheReadTokens": 0,
+                "uncachedInputTokens": 22299509,
+                "outputTokens": 177536,
+                "cacheReadTokens": 8919360,
                 "cacheWriteTokens": 0
               },
               "last": {
-                "turn": 9,
-                "step": 3,
+                "turn": 17,
+                "step": 48,
                 "buckets": {
-                  "uncachedInputTokens": 41413,
-                  "outputTokens": 326,
+                  "uncachedInputTokens": 85149,
+                  "outputTokens": 56,
                   "cacheReadTokens": 0,
                   "cacheWriteTokens": 0
                 }
@@ -1727,26 +1727,26 @@
           },
           "contextPressure": {
             "ver": 4,
-            "seq": 5151,
+            "seq": 18035,
             "val": {
-              "surfaceTokens": 90329,
+              "surfaceTokens": 97700,
               "contextWindow": 262144,
-              "pressureTokens": 41413,
-              "sampledSurfaceTokens": 89759
+              "pressureTokens": 85149,
+              "sampledSurfaceTokens": 97336
             }
           },
           "contextBreakdown": {
             "ver": 2,
-            "seq": 5151,
+            "seq": 18035,
             "val": {
               "systemTokens": 1508,
               "toolsTokens": 6376,
-              "messageTokens": 90329
+              "messageTokens": 97700
             }
           },
           "permissions": {
             "ver": 1,
-            "seq": 5151,
+            "seq": 18035,
             "val": {
               "preset": "danger-full-access",
               "sandbox": "danger-full-access",
@@ -1755,46 +1755,25 @@
           },
           "sessionListMetadata": {
             "ver": 1,
-            "seq": 5151,
+            "seq": 18035,
             "val": {
               "blank": false,
-              "lastPromptAt": 1789307118426
+              "lastPromptAt": 1789322074897
             }
           },
           "imageLimits": {
             "ver": 1,
-            "seq": 5151,
+            "seq": 18035,
             "val": null
           },
           "todos": {
             "ver": 2,
-            "seq": 5151,
-            "val": [
-              {
-                "content": "检查 storages/attachments/profiles 是否还有项目轨迹数据",
-                "status": "in_progress"
-              },
-              {
-                "content": "复制 5 个会话到仓库 dsh-sessions/ 并验证 zstd 完整性",
-                "status": "pending"
-              },
-              {
-                "content": "写 dsh-sessions/README 说明来源与刷新方式",
-                "status": "pending"
-              },
-              {
-                "content": "提交会话归档并双推 GitHub + Gogs",
-                "status": "pending"
-              },
-              {
-                "content": "验证双远端同步结果",
-                "status": "pending"
-              }
-            ]
+            "seq": 18035,
+            "val": null
           },
           "plan": {
             "ver": 1,
-            "seq": 5151,
+            "seq": 18035,
             "val": {
               "active": false,
               "wanted": null
