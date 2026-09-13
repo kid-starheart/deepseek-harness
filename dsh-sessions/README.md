@@ -21,6 +21,7 @@ DSH 采用集中式存储：所有项目的会话统一存在 `~/.dsh/sessions/`
 - `storages/session_projcache.json`：会话索引（标题、goal、归档状态）。
 - `storages/message_feedback.json`：消息反馈记录。
 - `storages/workspace.json`：Web 工作区索引。
+- `attachments/v1/objects/`：会话引用的附件对象（内容寻址存储），恢复时需与 storages 一并放回 `~/.dsh/attachments/v1/objects/`。
 
 ## 已归档会话（标题来自 projcache）
 
@@ -81,6 +82,7 @@ for proj in "${!M[@]}"; do
   done
 done
 cp ~/.dsh/storages/{session_projcache,message_feedback,workspace}.json dsh-sessions/storages/
+cp -r ~/.dsh/attachments/v1/objects dsh-sessions/attachments/v1/ 2>/dev/null
 git add dsh-sessions && git commit -m "chore: refresh DSH session archive"
 ```
 
