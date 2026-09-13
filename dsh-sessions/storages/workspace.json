@@ -6,6 +6,7 @@
   "global": {
     "initialized": true,
     "workspaceIds": [
+      "8bb9f0b3-4cf2-4eba-9673-f416dd3f5615",
       "dd1b510b-099d-44ee-b552-382331ef80f1",
       "88b0f80d-ea1a-4ed1-8b54-ab37fdfaf587",
       "684ac58e-6b7e-48bc-952a-1f00e6a08e2c"
@@ -42,6 +43,7 @@
         "path": "/home/kidxx/git/deepseek-harness",
         "title": "deepseek-harness",
         "sessionIds": [
+          "session-e37318ee-2468-4c7a-8cc8-55f536df8415",
           "session-64933fdf-777c-47f5-a56b-b8cdb4b772c8",
           "session-ef4d95dc-a446-4982-b0cb-f4ee69bf7056",
           "session-898b2aad-e7f0-4fa8-a490-f8784fab014d",
@@ -49,7 +51,7 @@
           "session-ce70365d-bfcf-4d99-9f82-bc54311eebc7"
         ],
         "createdAt": "2026-08-31T16:10:24.979Z",
-        "updatedAt": "2026-09-08T18:20:16.567Z"
+        "updatedAt": "2026-09-13T18:40:15.478Z"
       },
       "dd1b510b-099d-44ee-b552-382331ef80f1": {
         "path": "/home/kidxx/git/ai-free-key-hunter",
@@ -62,6 +64,15 @@
         ],
         "createdAt": "2026-08-31T16:29:36.665Z",
         "updatedAt": "2026-09-04T21:07:36.689Z"
+      },
+      "8bb9f0b3-4cf2-4eba-9673-f416dd3f5615": {
+        "path": "/home/kidxx/git/clash-yml",
+        "title": "clash-yml",
+        "sessionIds": [
+          "session-5c4e7224-401a-4653-82f3-4028dc5a0834"
+        ],
+        "createdAt": "2026-09-13T18:41:13.942Z",
+        "updatedAt": "2026-09-13T18:41:14.236Z"
       }
     }
   }
