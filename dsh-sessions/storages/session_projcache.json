@@ -1659,34 +1659,34 @@
         "rows": {
           "title": {
             "ver": 1,
-            "seq": 19888,
+            "seq": 19905,
             "val": "我现在想修改deepseek-harness项目"
           },
           "goal": {
             "ver": 4,
-            "seq": 19888,
+            "seq": 19905,
             "val": null
           },
           "sessionStats": {
             "ver": 1,
-            "seq": 19888,
+            "seq": 19905,
             "val": {
-              "turns": 27,
-              "steps": 513,
+              "turns": 28,
+              "steps": 514,
               "llmMs": 11494031,
               "toolMs": 9943812,
               "ttftMs": 6918588,
               "ttftSteps": 492,
               "decodeMs": 4575443,
               "decodeTokens": 195390,
-              "lastTurn": 27,
+              "lastTurn": 28,
               "openStep": null,
               "pendingCalls": {}
             }
           },
           "subagentTiming": {
             "ver": 2,
-            "seq": 19888,
+            "seq": 19905,
             "val": {
               "descriptorSeen": false,
               "settledMs": 0
@@ -1694,12 +1694,12 @@
           },
           "subagent": {
             "ver": 2,
-            "seq": 19888,
+            "seq": 19905,
             "val": {}
           },
           "tokenUsage": {
             "ver": 1,
-            "seq": 19888,
+            "seq": 19905,
             "val": {
               "totals": {
                 "uncachedInputTokens": 31080597,
@@ -1708,7 +1708,7 @@
                 "cacheWriteTokens": 0
               },
               "last": {
-                "turn": 27,
+                "turn": 28,
                 "step": 1,
                 "buckets": {
                   "uncachedInputTokens": 0,
@@ -1721,26 +1721,26 @@
           },
           "contextPressure": {
             "ver": 4,
-            "seq": 19888,
+            "seq": 19905,
             "val": {
-              "surfaceTokens": 111883,
+              "surfaceTokens": 111900,
               "contextWindow": 262144,
               "pressureTokens": 0,
-              "sampledSurfaceTokens": 111883
+              "sampledSurfaceTokens": 111900
             }
           },
           "contextBreakdown": {
             "ver": 2,
-            "seq": 19888,
+            "seq": 19905,
             "val": {
               "systemTokens": 1522,
               "toolsTokens": 6376,
-              "messageTokens": 111883
+              "messageTokens": 111900
             }
           },
           "permissions": {
             "ver": 1,
-            "seq": 19888,
+            "seq": 19905,
             "val": {
               "preset": "danger-full-access",
               "sandbox": "danger-full-access",
@@ -1749,20 +1749,20 @@
           },
           "sessionListMetadata": {
             "ver": 1,
-            "seq": 19888,
+            "seq": 19905,
             "val": {
               "blank": false,
-              "lastPromptAt": 1790779059288
+              "lastPromptAt": 1790857311540
             }
           },
           "imageLimits": {
             "ver": 1,
-            "seq": 19888,
+            "seq": 19905,
             "val": null
           },
           "plan": {
             "ver": 1,
-            "seq": 19888,
+            "seq": 19905,
             "val": {
               "active": false,
               "wanted": null
@@ -1770,7 +1770,7 @@
           },
           "todos": {
             "ver": 2,
-            "seq": 19888,
+            "seq": 19905,
             "val": null
           }
         }
@@ -1783,67 +1783,61 @@
         "rows": {
           "title": {
             "ver": 1,
-            "seq": 13008,
+            "seq": 13021,
             "val": "把项目提交到git 远程仓库"
           },
           "goal": {
             "ver": 4,
-            "seq": 13008,
+            "seq": 13021,
             "val": null
           },
           "sessionStats": {
             "ver": 1,
-            "seq": 13008,
+            "seq": 13021,
             "val": {
               "turns": 7,
-              "steps": 33,
-              "llmMs": 2288284,
+              "steps": 34,
+              "llmMs": 2339244,
               "toolMs": 239044,
-              "ttftMs": 877295,
-              "ttftSteps": 30,
-              "decodeMs": 1410989,
-              "decodeTokens": 14880,
+              "ttftMs": 920457,
+              "ttftSteps": 31,
+              "decodeMs": 1418787,
+              "decodeTokens": 15040,
               "lastTurn": 7,
-              "openStep": {
-                "turn": 7,
-                "step": 2,
-                "startTime": 1790855862467,
-                "firstTokenTime": 1790855905629
-              },
+              "openStep": null,
               "pendingCalls": {}
             }
           },
           "subagentTiming": {
             "ver": 2,
-            "seq": 13008,
+            "seq": 13021,
             "val": {
               "descriptorSeen": false,
-              "settledMs": 0,
-              "pendingTurnStart": 1790855791146
+              "settledMs": 0
             }
           },
           "subagent": {
             "ver": 2,
-            "seq": 13008,
+            "seq": 13021,
             "val": {}
           },
           "tokenUsage": {
             "ver": 1,
-            "seq": 13008,
+            "seq": 13021,
             "val": {
               "totals": {
-                "uncachedInputTokens": 195621,
-                "outputTokens": 14880,
-                "cacheReadTokens": 566293,
+                "uncachedInputTokens": 200830,
+                "outputTokens": 15040,
+                "cacheReadTokens": 594675,
                 "cacheWriteTokens": 0
               },
               "last": {
                 "turn": 7,
                 "step": 2,
                 "buckets": {
-                  "uncachedInputTokens": 0,
-                  "outputTokens": 0,
-                  "cacheReadTokens": 0,
+                  "uncachedInputTokens": 5209,
+                  "outputTokens": 160,
+                  "cacheReadTokens": 28382,
                   "cacheWriteTokens": 0
                 }
               }
@@ -1851,26 +1845,26 @@
           },
           "contextPressure": {
             "ver": 4,
-            "seq": 13008,
+            "seq": 13021,
             "val": {
-              "surfaceTokens": 22173,
+              "surfaceTokens": 22274,
               "contextWindow": 1048576,
-              "pressureTokens": 0,
+              "pressureTokens": 33591,
               "sampledSurfaceTokens": 22173
             }
           },
           "contextBreakdown": {
             "ver": 2,
-            "seq": 13008,
+            "seq": 13021,
             "val": {
               "systemTokens": 1509,
               "toolsTokens": 6376,
-              "messageTokens": 22173
+              "messageTokens": 22274
             }
           },
           "permissions": {
             "ver": 1,
-            "seq": 13008,
+            "seq": 13021,
             "val": {
               "preset": "workspace-write",
               "sandbox": "workspace-write",
@@ -1879,7 +1873,7 @@
           },
           "sessionListMetadata": {
             "ver": 1,
-            "seq": 13008,
+            "seq": 13021,
             "val": {
               "blank": false,
               "lastPromptAt": 1790855791265
@@ -1887,12 +1881,12 @@
           },
           "imageLimits": {
             "ver": 1,
-            "seq": 13008,
+            "seq": 13021,
             "val": null
           },
           "plan": {
             "ver": 1,
-            "seq": 13008,
+            "seq": 13021,
             "val": {
               "active": false,
               "wanted": null
@@ -1900,7 +1894,7 @@
           },
           "todos": {
             "ver": 2,
-            "seq": 13008,
+            "seq": 13021,
             "val": null
           }
         }
