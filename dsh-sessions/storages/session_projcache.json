@@ -1659,31 +1659,31 @@
         "rows": {
           "title": {
             "ver": 1,
-            "seq": 20215,
+            "seq": 20265,
             "val": "我现在想修改deepseek-harness项目"
           },
           "goal": {
             "ver": 4,
-            "seq": 20215,
+            "seq": 20265,
             "val": null
           },
           "sessionStats": {
             "ver": 1,
-            "seq": 20215,
+            "seq": 20265,
             "val": {
-              "turns": 37,
-              "steps": 523,
-              "llmMs": 11783594,
+              "turns": 38,
+              "steps": 524,
+              "llmMs": 11826239,
               "toolMs": 9943812,
-              "ttftMs": 7190830,
-              "ttftSteps": 500,
-              "decodeMs": 4592764,
-              "decodeTokens": 199579,
-              "lastTurn": 37,
+              "ttftMs": 7231033,
+              "ttftSteps": 501,
+              "decodeMs": 4595206,
+              "decodeTokens": 200270,
+              "lastTurn": 38,
               "openStep": {
-                "turn": 38,
+                "turn": 39,
                 "step": 1,
-                "startTime": 1790858931593,
+                "startTime": 1790859078192,
                 "firstTokenTime": null
               },
               "pendingCalls": {}
@@ -1691,35 +1691,35 @@
           },
           "subagentTiming": {
             "ver": 2,
-            "seq": 20215,
+            "seq": 20265,
             "val": {
               "descriptorSeen": false,
               "settledMs": 0,
-              "pendingTurnStart": 1790858931476
+              "pendingTurnStart": 1790859078085
             }
           },
           "subagent": {
             "ver": 2,
-            "seq": 20215,
+            "seq": 20265,
             "val": {}
           },
           "tokenUsage": {
             "ver": 1,
-            "seq": 20215,
+            "seq": 20265,
             "val": {
               "totals": {
-                "uncachedInputTokens": 31552986,
-                "outputTokens": 199579,
-                "cacheReadTokens": 9638454,
+                "uncachedInputTokens": 31559921,
+                "outputTokens": 200270,
+                "cacheReadTokens": 9783898,
                 "cacheWriteTokens": 0
               },
               "last": {
-                "turn": 37,
+                "turn": 39,
                 "step": 1,
                 "buckets": {
-                  "uncachedInputTokens": 5842,
-                  "outputTokens": 780,
-                  "cacheReadTokens": 145438,
+                  "uncachedInputTokens": 0,
+                  "outputTokens": 0,
+                  "cacheReadTokens": 0,
                   "cacheWriteTokens": 0
                 }
               }
@@ -1727,26 +1727,26 @@
           },
           "contextPressure": {
             "ver": 4,
-            "seq": 20215,
+            "seq": 20265,
             "val": {
-              "surfaceTokens": 115553,
+              "surfaceTokens": 115935,
               "contextWindow": 1048576,
-              "pressureTokens": 151280,
-              "sampledSurfaceTokens": 114837
+              "pressureTokens": 0,
+              "sampledSurfaceTokens": 115935
             }
           },
           "contextBreakdown": {
             "ver": 2,
-            "seq": 20215,
+            "seq": 20265,
             "val": {
               "systemTokens": 1509,
               "toolsTokens": 6376,
-              "messageTokens": 115553
+              "messageTokens": 115935
             }
           },
           "permissions": {
             "ver": 1,
-            "seq": 20215,
+            "seq": 20265,
             "val": {
               "preset": "danger-full-access",
               "sandbox": "danger-full-access",
@@ -1755,25 +1755,25 @@
           },
           "sessionListMetadata": {
             "ver": 1,
-            "seq": 20215,
+            "seq": 20265,
             "val": {
               "blank": false,
-              "lastPromptAt": 1790858931595
+              "lastPromptAt": 1790859078194
             }
           },
           "imageLimits": {
             "ver": 1,
-            "seq": 20215,
+            "seq": 20265,
             "val": null
           },
           "todos": {
             "ver": 2,
-            "seq": 20215,
+            "seq": 20265,
             "val": null
           },
           "plan": {
             "ver": 1,
-            "seq": 20215,
+            "seq": 20265,
             "val": {
               "active": false,
               "wanted": null
