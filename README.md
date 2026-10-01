@@ -27,7 +27,7 @@ The command starts the Web UI, served at `http://127.0.0.1:3080` by default. See
 To run from a repository checkout:
 
 ```sh
-git clone https://github.com/deepseek-ai/deepseek-harness.git
+git clone https://github.com/kid-starheart/deepseek-harness.git
 cd deepseek-harness
 pnpm install
 pnpm run build
@@ -46,7 +46,8 @@ Edit the proxy settings at the top of the script (`HTTP_PROXY`, `HTTPS_PROXY`, `
 
 ## Community and support
 
-- Feel free to submit feedback or bug reports through [GitHub Discussions](https://github.com/deepseek-ai/deepseek-harness/discussions).
+- Feel free to submit feedback or bug reports through [GitHub](https://github.com/kid-starheart/deepseek-harness).
+- See also our private server: [https://kidxx.vip/git/wenxc/deepseek-harness](https://kidxx.vip/git/wenxc/deepseek-harness).
 - Add the [`dsh-plugin`](https://github.com/topics/dsh-plugin) topic to your plugin repository for discoverability.
 - Join <a href="https://discord.gg/Ycq5dCaS4">DeepSeek Harness Discord community</a>.
 
