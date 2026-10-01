@@ -1659,17 +1659,17 @@
         "rows": {
           "title": {
             "ver": 1,
-            "seq": 20210,
+            "seq": 20215,
             "val": "我现在想修改deepseek-harness项目"
           },
           "goal": {
             "ver": 4,
-            "seq": 20210,
+            "seq": 20215,
             "val": null
           },
           "sessionStats": {
             "ver": 1,
-            "seq": 20210,
+            "seq": 20215,
             "val": {
               "turns": 37,
               "steps": 523,
@@ -1680,26 +1680,32 @@
               "decodeMs": 4592764,
               "decodeTokens": 199579,
               "lastTurn": 37,
-              "openStep": null,
+              "openStep": {
+                "turn": 38,
+                "step": 1,
+                "startTime": 1790858931593,
+                "firstTokenTime": null
+              },
               "pendingCalls": {}
             }
           },
           "subagentTiming": {
             "ver": 2,
-            "seq": 20210,
+            "seq": 20215,
             "val": {
               "descriptorSeen": false,
-              "settledMs": 0
+              "settledMs": 0,
+              "pendingTurnStart": 1790858931476
             }
           },
           "subagent": {
             "ver": 2,
-            "seq": 20210,
+            "seq": 20215,
             "val": {}
           },
           "tokenUsage": {
             "ver": 1,
-            "seq": 20210,
+            "seq": 20215,
             "val": {
               "totals": {
                 "uncachedInputTokens": 31552986,
@@ -1721,9 +1727,9 @@
           },
           "contextPressure": {
             "ver": 4,
-            "seq": 20210,
+            "seq": 20215,
             "val": {
-              "surfaceTokens": 115328,
+              "surfaceTokens": 115553,
               "contextWindow": 1048576,
               "pressureTokens": 151280,
               "sampledSurfaceTokens": 114837
@@ -1731,16 +1737,16 @@
           },
           "contextBreakdown": {
             "ver": 2,
-            "seq": 20210,
+            "seq": 20215,
             "val": {
               "systemTokens": 1509,
               "toolsTokens": 6376,
-              "messageTokens": 115328
+              "messageTokens": 115553
             }
           },
           "permissions": {
             "ver": 1,
-            "seq": 20210,
+            "seq": 20215,
             "val": {
               "preset": "danger-full-access",
               "sandbox": "danger-full-access",
@@ -1749,25 +1755,25 @@
           },
           "sessionListMetadata": {
             "ver": 1,
-            "seq": 20210,
+            "seq": 20215,
             "val": {
               "blank": false,
-              "lastPromptAt": 1790858804675
+              "lastPromptAt": 1790858931595
             }
           },
           "imageLimits": {
             "ver": 1,
-            "seq": 20210,
+            "seq": 20215,
             "val": null
           },
           "todos": {
             "ver": 2,
-            "seq": 20210,
+            "seq": 20215,
             "val": null
           },
           "plan": {
             "ver": 1,
-            "seq": 20210,
+            "seq": 20215,
             "val": {
               "active": false,
               "wanted": null
