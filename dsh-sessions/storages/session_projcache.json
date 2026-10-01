@@ -1783,53 +1783,47 @@
         "rows": {
           "title": {
             "ver": 1,
-            "seq": 12967,
+            "seq": 12975,
             "val": "把项目提交到git 远程仓库"
           },
           "goal": {
             "ver": 4,
-            "seq": 12967,
+            "seq": 12975,
             "val": null
           },
           "sessionStats": {
             "ver": 1,
-            "seq": 12967,
+            "seq": 12975,
             "val": {
-              "turns": 5,
-              "steps": 31,
+              "turns": 6,
+              "steps": 32,
               "llmMs": 2234517,
               "toolMs": 221688,
               "ttftMs": 827679,
               "ttftSteps": 29,
               "decodeMs": 1406838,
               "decodeTokens": 14818,
-              "lastTurn": 5,
-              "openStep": {
-                "turn": 6,
-                "step": 1,
-                "startTime": 1790855715266,
-                "firstTokenTime": null
-              },
+              "lastTurn": 6,
+              "openStep": null,
               "pendingCalls": {}
             }
           },
           "subagentTiming": {
             "ver": 2,
-            "seq": 12967,
+            "seq": 12975,
             "val": {
               "descriptorSeen": false,
-              "settledMs": 0,
-              "pendingTurnStart": 1790855715161
+              "settledMs": 0
             }
           },
           "subagent": {
             "ver": 2,
-            "seq": 12967,
+            "seq": 12975,
             "val": {}
           },
           "tokenUsage": {
             "ver": 1,
-            "seq": 12967,
+            "seq": 12975,
             "val": {
               "totals": {
                 "uncachedInputTokens": 162890,
@@ -1851,7 +1845,7 @@
           },
           "contextPressure": {
             "ver": 4,
-            "seq": 12967,
+            "seq": 12975,
             "val": {
               "surfaceTokens": 21462,
               "contextWindow": 1048576,
@@ -1861,7 +1855,7 @@
           },
           "contextBreakdown": {
             "ver": 2,
-            "seq": 12967,
+            "seq": 12975,
             "val": {
               "systemTokens": 1509,
               "toolsTokens": 6376,
@@ -1870,7 +1864,7 @@
           },
           "permissions": {
             "ver": 1,
-            "seq": 12967,
+            "seq": 12975,
             "val": {
               "preset": "workspace-write",
               "sandbox": "workspace-write",
@@ -1879,7 +1873,7 @@
           },
           "sessionListMetadata": {
             "ver": 1,
-            "seq": 12967,
+            "seq": 12975,
             "val": {
               "blank": false,
               "lastPromptAt": 1790855715267
@@ -1887,12 +1881,12 @@
           },
           "imageLimits": {
             "ver": 1,
-            "seq": 12967,
+            "seq": 12975,
             "val": null
           },
           "plan": {
             "ver": 1,
-            "seq": 12967,
+            "seq": 12975,
             "val": {
               "active": false,
               "wanted": null
@@ -1900,7 +1894,7 @@
           },
           "todos": {
             "ver": 2,
-            "seq": 12967,
+            "seq": 12975,
             "val": null
           }
         }
