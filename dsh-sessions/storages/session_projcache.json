@@ -1659,34 +1659,34 @@
         "rows": {
           "title": {
             "ver": 1,
-            "seq": 20101,
+            "seq": 20133,
             "val": "我现在想修改deepseek-harness项目"
           },
           "goal": {
             "ver": 4,
-            "seq": 20101,
+            "seq": 20133,
             "val": null
           },
           "sessionStats": {
             "ver": 1,
-            "seq": 20101,
+            "seq": 20133,
             "val": {
-              "turns": 34,
-              "steps": 520,
-              "llmMs": 11694849,
+              "turns": 35,
+              "steps": 521,
+              "llmMs": 11707413,
               "toolMs": 9943812,
-              "ttftMs": 7108287,
-              "ttftSteps": 497,
-              "decodeMs": 4586562,
-              "decodeTokens": 197920,
-              "lastTurn": 34,
+              "ttftMs": 7119508,
+              "ttftSteps": 498,
+              "decodeMs": 4587905,
+              "decodeTokens": 198360,
+              "lastTurn": 35,
               "openStep": null,
               "pendingCalls": {}
             }
           },
           "subagentTiming": {
             "ver": 2,
-            "seq": 20101,
+            "seq": 20133,
             "val": {
               "descriptorSeen": false,
               "settledMs": 0
@@ -1694,26 +1694,26 @@
           },
           "subagent": {
             "ver": 2,
-            "seq": 20101,
+            "seq": 20133,
             "val": {}
           },
           "tokenUsage": {
             "ver": 1,
-            "seq": 20101,
+            "seq": 20133,
             "val": {
               "totals": {
-                "uncachedInputTokens": 31537152,
-                "outputTokens": 197920,
-                "cacheReadTokens": 9202140,
+                "uncachedInputTokens": 31541845,
+                "outputTokens": 198360,
+                "cacheReadTokens": 9347578,
                 "cacheWriteTokens": 0
               },
               "last": {
-                "turn": 34,
+                "turn": 35,
                 "step": 1,
                 "buckets": {
-                  "uncachedInputTokens": 0,
-                  "outputTokens": 0,
-                  "cacheReadTokens": 0,
+                  "uncachedInputTokens": 4693,
+                  "outputTokens": 440,
+                  "cacheReadTokens": 145438,
                   "cacheWriteTokens": 0
                 }
               }
@@ -1721,26 +1721,26 @@
           },
           "contextPressure": {
             "ver": 4,
-            "seq": 20101,
+            "seq": 20133,
             "val": {
-              "surfaceTokens": 113999,
+              "surfaceTokens": 114414,
               "contextWindow": 1048576,
-              "pressureTokens": 0,
-              "sampledSurfaceTokens": 113999
+              "pressureTokens": 150131,
+              "sampledSurfaceTokens": 114183
             }
           },
           "contextBreakdown": {
             "ver": 2,
-            "seq": 20101,
+            "seq": 20133,
             "val": {
               "systemTokens": 1509,
               "toolsTokens": 6376,
-              "messageTokens": 113999
+              "messageTokens": 114414
             }
           },
           "permissions": {
             "ver": 1,
-            "seq": 20101,
+            "seq": 20133,
             "val": {
               "preset": "danger-full-access",
               "sandbox": "danger-full-access",
@@ -1749,25 +1749,25 @@
           },
           "sessionListMetadata": {
             "ver": 1,
-            "seq": 20101,
+            "seq": 20133,
             "val": {
               "blank": false,
-              "lastPromptAt": 1790858513452
+              "lastPromptAt": 1790858528809
             }
           },
           "imageLimits": {
             "ver": 1,
-            "seq": 20101,
+            "seq": 20133,
             "val": null
           },
           "todos": {
             "ver": 2,
-            "seq": 20101,
+            "seq": 20133,
             "val": null
           },
           "plan": {
             "ver": 1,
-            "seq": 20101,
+            "seq": 20133,
             "val": {
               "active": false,
               "wanted": null
