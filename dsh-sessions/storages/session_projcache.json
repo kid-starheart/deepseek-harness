@@ -1659,67 +1659,61 @@
         "rows": {
           "title": {
             "ver": 1,
-            "seq": 20265,
+            "seq": 20300,
             "val": "我现在想修改deepseek-harness项目"
           },
           "goal": {
             "ver": 4,
-            "seq": 20265,
+            "seq": 20300,
             "val": null
           },
           "sessionStats": {
             "ver": 1,
-            "seq": 20265,
+            "seq": 20300,
             "val": {
-              "turns": 38,
-              "steps": 524,
-              "llmMs": 11826239,
+              "turns": 39,
+              "steps": 525,
+              "llmMs": 11856258,
               "toolMs": 9943812,
-              "ttftMs": 7231033,
-              "ttftSteps": 501,
-              "decodeMs": 4595206,
-              "decodeTokens": 200270,
-              "lastTurn": 38,
-              "openStep": {
-                "turn": 39,
-                "step": 1,
-                "startTime": 1790859078192,
-                "firstTokenTime": null
-              },
+              "ttftMs": 7259200,
+              "ttftSteps": 502,
+              "decodeMs": 4597058,
+              "decodeTokens": 200904,
+              "lastTurn": 39,
+              "openStep": null,
               "pendingCalls": {}
             }
           },
           "subagentTiming": {
             "ver": 2,
-            "seq": 20265,
+            "seq": 20300,
             "val": {
               "descriptorSeen": false,
-              "settledMs": 0,
-              "pendingTurnStart": 1790859078085
+              "settledMs": 0
             }
           },
           "subagent": {
             "ver": 2,
-            "seq": 20265,
+            "seq": 20300,
             "val": {}
           },
           "tokenUsage": {
             "ver": 1,
-            "seq": 20265,
+            "seq": 20300,
             "val": {
               "totals": {
-                "uncachedInputTokens": 31559921,
-                "outputTokens": 200270,
-                "cacheReadTokens": 9783898,
+                "uncachedInputTokens": 31567552,
+                "outputTokens": 200904,
+                "cacheReadTokens": 9929344,
                 "cacheWriteTokens": 0
               },
               "last": {
                 "turn": 39,
                 "step": 1,
                 "buckets": {
-                  "uncachedInputTokens": 0,
-                  "outputTokens": 0,
-                  "cacheReadTokens": 0,
+                  "uncachedInputTokens": 7631,
+                  "outputTokens": 634,
+                  "cacheReadTokens": 145446,
                   "cacheWriteTokens": 0
                 }
               }
@@ -1727,26 +1721,26 @@
           },
           "contextPressure": {
             "ver": 4,
-            "seq": 20265,
+            "seq": 20300,
             "val": {
-              "surfaceTokens": 115935,
+              "surfaceTokens": 116252,
               "contextWindow": 1048576,
-              "pressureTokens": 0,
+              "pressureTokens": 153077,
               "sampledSurfaceTokens": 115935
             }
           },
           "contextBreakdown": {
             "ver": 2,
-            "seq": 20265,
+            "seq": 20300,
             "val": {
               "systemTokens": 1509,
               "toolsTokens": 6376,
-              "messageTokens": 115935
+              "messageTokens": 116252
             }
           },
           "permissions": {
             "ver": 1,
-            "seq": 20265,
+            "seq": 20300,
             "val": {
               "preset": "danger-full-access",
               "sandbox": "danger-full-access",
@@ -1755,7 +1749,7 @@
           },
           "sessionListMetadata": {
             "ver": 1,
-            "seq": 20265,
+            "seq": 20300,
             "val": {
               "blank": false,
               "lastPromptAt": 1790859078194
@@ -1763,17 +1757,17 @@
           },
           "imageLimits": {
             "ver": 1,
-            "seq": 20265,
+            "seq": 20300,
             "val": null
           },
           "todos": {
             "ver": 2,
-            "seq": 20265,
+            "seq": 20300,
             "val": null
           },
           "plan": {
             "ver": 1,
-            "seq": 20265,
+            "seq": 20300,
             "val": {
               "active": false,
               "wanted": null
@@ -1789,34 +1783,34 @@
         "rows": {
           "title": {
             "ver": 1,
-            "seq": 13021,
+            "seq": 13040,
             "val": "把项目提交到git 远程仓库"
           },
           "goal": {
             "ver": 4,
-            "seq": 13021,
+            "seq": 13040,
             "val": null
           },
           "sessionStats": {
             "ver": 1,
-            "seq": 13021,
+            "seq": 13040,
             "val": {
-              "turns": 7,
-              "steps": 34,
+              "turns": 8,
+              "steps": 35,
               "llmMs": 2339244,
               "toolMs": 239044,
               "ttftMs": 920457,
               "ttftSteps": 31,
               "decodeMs": 1418787,
               "decodeTokens": 15040,
-              "lastTurn": 7,
+              "lastTurn": 8,
               "openStep": null,
               "pendingCalls": {}
             }
           },
           "subagentTiming": {
             "ver": 2,
-            "seq": 13021,
+            "seq": 13040,
             "val": {
               "descriptorSeen": false,
               "settledMs": 0
@@ -1824,12 +1818,12 @@
           },
           "subagent": {
             "ver": 2,
-            "seq": 13021,
+            "seq": 13040,
             "val": {}
           },
           "tokenUsage": {
             "ver": 1,
-            "seq": 13021,
+            "seq": 13040,
             "val": {
               "totals": {
                 "uncachedInputTokens": 200830,
@@ -1838,12 +1832,12 @@
                 "cacheWriteTokens": 0
               },
               "last": {
-                "turn": 7,
-                "step": 2,
+                "turn": 8,
+                "step": 1,
                 "buckets": {
-                  "uncachedInputTokens": 5209,
-                  "outputTokens": 160,
-                  "cacheReadTokens": 28382,
+                  "uncachedInputTokens": 0,
+                  "outputTokens": 0,
+                  "cacheReadTokens": 0,
                   "cacheWriteTokens": 0
                 }
               }
@@ -1851,26 +1845,26 @@
           },
           "contextPressure": {
             "ver": 4,
-            "seq": 13021,
+            "seq": 13040,
             "val": {
-              "surfaceTokens": 22274,
+              "surfaceTokens": 22295,
               "contextWindow": 1048576,
-              "pressureTokens": 33591,
-              "sampledSurfaceTokens": 22173
+              "pressureTokens": 0,
+              "sampledSurfaceTokens": 22295
             }
           },
           "contextBreakdown": {
             "ver": 2,
-            "seq": 13021,
+            "seq": 13040,
             "val": {
               "systemTokens": 1509,
               "toolsTokens": 6376,
-              "messageTokens": 22274
+              "messageTokens": 22295
             }
           },
           "permissions": {
             "ver": 1,
-            "seq": 13021,
+            "seq": 13040,
             "val": {
               "preset": "workspace-write",
               "sandbox": "workspace-write",
@@ -1879,20 +1873,20 @@
           },
           "sessionListMetadata": {
             "ver": 1,
-            "seq": 13021,
+            "seq": 13040,
             "val": {
               "blank": false,
-              "lastPromptAt": 1790855791265
+              "lastPromptAt": 1791195476632
             }
           },
           "imageLimits": {
             "ver": 1,
-            "seq": 13021,
+            "seq": 13040,
             "val": null
           },
           "plan": {
             "ver": 1,
-            "seq": 13021,
+            "seq": 13040,
             "val": {
               "active": false,
               "wanted": null
@@ -1900,7 +1894,7 @@
           },
           "todos": {
             "ver": 2,
-            "seq": 13021,
+            "seq": 13040,
             "val": null
           }
         }
