@@ -1783,61 +1783,67 @@
         "rows": {
           "title": {
             "ver": 1,
-            "seq": 13094,
+            "seq": 13125,
             "val": "把项目提交到git 远程仓库"
           },
           "goal": {
             "ver": 4,
-            "seq": 13094,
+            "seq": 13125,
             "val": null
           },
           "sessionStats": {
             "ver": 1,
-            "seq": 13094,
+            "seq": 13125,
             "val": {
-              "turns": 10,
-              "steps": 39,
-              "llmMs": 2359340,
-              "toolMs": 267953,
-              "ttftMs": 939629,
-              "ttftSteps": 34,
-              "decodeMs": 1419711,
-              "decodeTokens": 15428,
-              "lastTurn": 10,
-              "openStep": null,
+              "turns": 11,
+              "steps": 41,
+              "llmMs": 2371157,
+              "toolMs": 285615,
+              "ttftMs": 951404,
+              "ttftSteps": 36,
+              "decodeMs": 1419753,
+              "decodeTokens": 15936,
+              "lastTurn": 11,
+              "openStep": {
+                "turn": 11,
+                "step": 3,
+                "startTime": 1791200484396,
+                "firstTokenTime": null
+              },
               "pendingCalls": {}
             }
           },
           "subagentTiming": {
             "ver": 2,
-            "seq": 13094,
+            "seq": 13125,
             "val": {
               "descriptorSeen": false,
-              "settledMs": 0
+              "settledMs": 0,
+              "pendingTurnStart": 1791200454609
             }
           },
           "subagent": {
             "ver": 2,
-            "seq": 13094,
+            "seq": 13125,
             "val": {}
           },
           "tokenUsage": {
             "ver": 1,
-            "seq": 13094,
+            "seq": 13125,
             "val": {
               "totals": {
-                "uncachedInputTokens": 275119,
-                "outputTokens": 15428,
-                "cacheReadTokens": 623049,
+                "uncachedInputTokens": 313318,
+                "outputTokens": 15936,
+                "cacheReadTokens": 655475,
                 "cacheWriteTokens": 0
               },
               "last": {
-                "turn": 9,
-                "step": 3,
+                "turn": 11,
+                "step": 2,
                 "buckets": {
-                  "uncachedInputTokens": 34873,
-                  "outputTokens": 158,
-                  "cacheReadTokens": 0,
+                  "uncachedInputTokens": 3135,
+                  "outputTokens": 65,
+                  "cacheReadTokens": 32426,
                   "cacheWriteTokens": 0
                 }
               }
@@ -1845,26 +1851,26 @@
           },
           "contextPressure": {
             "ver": 4,
-            "seq": 13094,
+            "seq": 13125,
             "val": {
-              "surfaceTokens": 23303,
+              "surfaceTokens": 24466,
               "contextWindow": 1048576,
-              "pressureTokens": 34873,
-              "sampledSurfaceTokens": 23203
+              "pressureTokens": 35561,
+              "sampledSurfaceTokens": 23758
             }
           },
           "contextBreakdown": {
             "ver": 2,
-            "seq": 13094,
+            "seq": 13125,
             "val": {
               "systemTokens": 1509,
               "toolsTokens": 6376,
-              "messageTokens": 23303
+              "messageTokens": 24466
             }
           },
           "permissions": {
             "ver": 1,
-            "seq": 13094,
+            "seq": 13125,
             "val": {
               "preset": "workspace-write",
               "sandbox": "workspace-write",
@@ -1873,20 +1879,20 @@
           },
           "sessionListMetadata": {
             "ver": 1,
-            "seq": 13094,
+            "seq": 13125,
             "val": {
               "blank": false,
-              "lastPromptAt": 1791200348262
+              "lastPromptAt": 1791200454734
             }
           },
           "imageLimits": {
             "ver": 1,
-            "seq": 13094,
+            "seq": 13125,
             "val": null
           },
           "plan": {
             "ver": 1,
-            "seq": 13094,
+            "seq": 13125,
             "val": {
               "active": false,
               "wanted": null
@@ -1894,7 +1900,7 @@
           },
           "todos": {
             "ver": 2,
-            "seq": 13094,
+            "seq": 13125,
             "val": null
           }
         }
